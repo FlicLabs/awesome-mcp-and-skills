@@ -72,23 +72,23 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Notion MCP Server** | Productivity | `api_key` | `npx -y @notionhq/notion-mcp-server` | [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) |
 | **Supabase MCP** | Databases | `oauth` | `https://mcp.supabase.com/mcp` | [supabase/mcp](https://github.com/supabase/mcp) |
 | **Stripe AI & MCP Toolkit** | Payments | `api_key` | `https://mcp.stripe.com` | [stripe/ai](https://github.com/stripe/ai) |
-| **Escrow MCP (MM)** | Payments & Commerce | `none` | `https://escrowmcp.org/mcp` | [escrowmcp.org](https://escrowmcp.org) |
-| **Humanoids.org Robotics MCP** | Docs & Knowledge | `none` | `https://humanoids.org/api/mcp` | [humanoids.org](https://humanoids.org) |
-| **Arcade.fun Game Builder MCP** | Developer Tools | `none` | `https://arcade.fun/mcp` | [arcade.fun](https://arcade.fun) |
-| **Meetful Video & Transcripts MCP** | Communication & Mail | `none` | `https://meetful.com/mcp` | [meetful.com](https://meetful.com) |
-| **MyLastWill Estate & Bequest MCP** | Docs & Knowledge | `none` | `https://mylastwill.org/mcp` | [mylastwill.org](https://mylastwill.org) |
+| **Escrow MCP (MM)** | Payments & Commerce | `none` | `https://escrowmcp.org/mcp` | [FlicLabs/escrowmcp-mcp](https://github.com/FlicLabs/escrowmcp-mcp) |
+| **Humanoids.org Robotics MCP** | Docs & Knowledge | `none` | `https://humanoids.org/api/mcp` | [FlicLabs/humanoids-mcp](https://github.com/FlicLabs/humanoids-mcp) |
+| **Arcade.fun Game Builder MCP** | Developer Tools | `none` | `https://arcade.fun/mcp` | [FlicLabs/arcade-fun-mcp](https://github.com/FlicLabs/arcade-fun-mcp) |
+| **Meetful Video & Transcripts MCP** | Communication & Mail | `none` | `https://meetful.com/mcp` | [FlicLabs/meetful-mcp](https://github.com/FlicLabs/meetful-mcp) |
+| **MyLastWill Estate & Bequest MCP** | Docs & Knowledge | `none` | `https://mylastwill.org/mcp` | [FlicLabs/mylastwill-mcp](https://github.com/FlicLabs/mylastwill-mcp) |
 | **SongGPT Studio MCP** | Agent Workflows | `api_key` | `https://be.songgpt.com/mcp` | [FlicLabs/songgpt-mcp](https://github.com/FlicLabs/songgpt-mcp) |
-| **Landosaur Land Marketplace MCP** | Payments & Commerce | `none` | `https://landosaur.com/api/mcp` | [landosaur.com](https://landosaur.com) |
+| **Landosaur Land Marketplace MCP** | Payments & Commerce | `none` | `https://landosaur.com/api/mcp/` | [FlicLabs/landosaur-mcp](https://github.com/FlicLabs/landosaur-mcp) |
 | **SyncBook Network Discovery MCP** | Agent Workflows | `none` | `https://syncbook.org/mcp/public` | [theguysaccount/syncbook-chatgpt](https://github.com/theguysaccount/syncbook-chatgpt) |
-| **Chartable Data Viz & Podcast MCP** | Frontend & Web | `none` | `https://chartable.org/api/mcp` | [chartable.org](https://chartable.org) |
+| **Chartable Data Viz & Podcast MCP** | Frontend & Web | `none` | `https://chartable.org/api/mcp` | [FlicLabs/chartable-mcp](https://github.com/FlicLabs/chartable-mcp) |
 | **VentureFellowships Matcher MCP** | Docs & Knowledge | `none` | `https://venturefellowships.com/api/mcp` | [theguysaccount/venturefellowships-mcp](https://github.com/theguysaccount/venturefellowships-mcp) |
-| **Creditable Startup Credits & Investor Routes MCP** | Docs & Knowledge | `none` | `https://creditable.vc/mcp` | [creditable.vc](https://creditable.vc) |
+| **Creditable Startup Credits & Investor Routes MCP** | Docs & Knowledge | `none` | `https://creditable.vc/mcp` | [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp) |
 | **MemeStudio Generator MCP** | Frontend & Web | `none` | `https://memestudio.org/api/mcp` | [theguysaccount/memestudio-mcp](https://github.com/theguysaccount/memestudio-mcp) |
 | **AI Face Scan Public MCP** | Agent Workflows | `none` | `https://www.aifacescan.org/api/mcp` | [www.aifacescan.org](https://www.aifacescan.org) |
-| **Tellscreen Screen-to-Spec MCP** | Developer Tools | `none` | `https://tellscreen.com/mcp` | [tellscreen.com](https://tellscreen.com) |
+| **Tellscreen Screen-to-Spec MCP** | Developer Tools | `none` | `https://tellscreen.com/mcp` | [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) |
 | **FaceSearchAI Public MCP** | Agent Workflows | `none` | `https://www.facesearchai.com/api/mcp` | [FlicLabs/facesearchai-apify-mcp](https://github.com/FlicLabs/facesearchai-apify-mcp) |
 | **PeDiagram Architecture & Repo Diagram MCP** | Developer Tools | `none` | `https://pediagram.org/api/mcp` | [theguysaccount/pediagram-mcp](https://github.com/theguysaccount/pediagram-mcp) |
-| **BodyMaxxing Biometrics & PhenoAge MCP** | Docs & Knowledge | `none` | `https://bodymaxxing.org/api/mcp` | [bodymaxxing.org](https://bodymaxxing.org) |
+| **BodyMaxxing Biometrics & PhenoAge MCP** | Docs & Knowledge | `none` | `https://bodymaxxing.org/api/mcp` | [FlicLabs/bodymaxxing-mcp](https://github.com/FlicLabs/bodymaxxing-mcp) |
 | **Protext OIDC Portable AI Memory MCP** | Cloud & Infrastructure | `none` | `https://protext.org/api/mcp` | [FlicLabs/protext](https://github.com/FlicLabs/protext) |
 | **Droid Open Robotics & Automation MCP** | Agent Workflows | `none` | `https://droid.org/api/mcp` | [droid.org](https://droid.org) |
 | **FlicHire Video Editor Recruiting MCP** | Agent Workflows | `none` | `https://www.flichire.com/api/mcp` | [www.flichire.com](https://www.flichire.com) |
@@ -98,6 +98,36 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Tellavibe Interactive Story Studio MCP** | Frontend & Web | `none` | `https://tellavibe.com/api/mcp` | [tellavibe.com](https://tellavibe.com) |
 | **Sound of Meme AI Song Studio MCP** | Frontend & Web | `none` | `https://soundofmeme.com/api/mcp` | [soundofmeme.com](https://soundofmeme.com) |
 | **Tatbox AI Tattoo Visualizer MCP** | Frontend & Web | `none` | `https://www.tatbox.ai/api/mcp` | [www.tatbox.ai](https://www.tatbox.ai) |
+| **FamilyUnit U.S. Census Surname MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Charitology Global Charity Index MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **MedUnlock Orphaned Pharmacopoeia MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **FraudBad Government Spending Fraud MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/fraudbad/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Congress Atlas 119th Congress MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Prophet Ventures Ripeness Board MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/prophetventures/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **The Situation Monitor Live Threat MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **GeminiLaunch AI Site Publishing MCP** | Cloud & Infrastructure | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/geminilaunch/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Game of Creators Clipping Campaigns MCP** | Payments & Commerce | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/gameofcreators/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **GIF Studios Brand GIF Packs MCP** | Payments & Commerce | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/gifstudios/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Gifmor AI GIF Pack Engine MCP** | Agent Workflows | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/gifmor/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Swissmote Technical Hiring MCP** | Payments & Commerce | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/swissmote/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **MAHA Body OS Metabolic Health MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/mahaos/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Green Machine Sports Analytics MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/greeniemachine/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **PRENK AI Voice Call Studio MCP** | Agent Workflows | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/prenk/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Pump Gym AI Fitness & Plans MCP** | Payments & Commerce | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/pumpgym/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Teethsi AI Smile & Veneer Preview MCP** | Payments & Commerce | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/teethsi/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Bloomscroll Mindful Learning Feed MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/bloomscroll/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Creatorships Creator Discovery MCP** | Payments & Commerce | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/creatorships/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **NeighborGood Local Community Hub MCP** | Payments & Commerce | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/neighborgood/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **WeMotions Video Reflection App MCP** | Communication & Mail | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/wemotions/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **MemeMates Humor & Meme Studio MCP** | Communication & Mail | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/mememates/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **ShroomTherapy 50-State Legal Guide MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/shroomtherapy/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **DelegateCapital SPV & Waterfall MCP** | Payments & Commerce | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/delegatecapital/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Starter Studio Investor Readiness MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/starterstudio/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **VxC (VIBESxCODED) Vibe-Coding MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/vibescoded/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **MiniVanguard Portfolio Analytics MCP** | Payments & Commerce | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/minivanguard/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **AudioSage Human Audio Craft & DSP MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/audiosage/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Workplete AI Workflow Automation MCP** | Agent Workflows | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Colabio Engineering Workspace MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **DomainSense MCP** | Web Data & DNS | `none` | `https://domainsense.org/mcp` | [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) |
 
 ### Agent Skills & Distribution Tools
