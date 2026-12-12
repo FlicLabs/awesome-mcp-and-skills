@@ -949,5 +949,30 @@
       "ai-art",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "domainsense",
+    "name": "DomainSense MCP",
+    "kind": "mcp_server",
+    "category": "web-data",
+    "tagline": "Live IANA RDAP/DNS intelligence, 1,435+ TLD Atlas, DNIB market pulse, and concierge domain acquisition.",
+    "description": "Zero-auth Streamable HTTP MCP server exposing 8 tools, 4 resources, and 3 prompts for live IANA RDAP and Cloudflare DoH (NS/A/AAAA/MX/TXT/CAA) domain lookups, side-by-side comparison, 1,435+ delegated IANA TLDs, Verisign DNIB quarterly market data, and programmatic Stripe Checkout for Concierge Domain Acquisition ($149 one-time) or Pro Monitoring ($19/mo).",
+    "repo_url": "https://github.com/FlicLabs/domainsense-mcp",
+    "website_url": "https://domainsense.org",
+    "mcp_endpoint": "https://domainsense.org/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http domainsense https://domainsense.org/mcp",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "rdap",
+      "dns",
+      "domains",
+      "tld",
+      "iana",
+      "stripe",
+      "streamable-http"
+    ]
   }
 ]

@@ -98,6 +98,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Tellavibe Interactive Story Studio MCP** | Frontend & Web | `none` | `https://tellavibe.com/api/mcp` | [tellavibe.com](https://tellavibe.com) |
 | **Sound of Meme AI Song Studio MCP** | Frontend & Web | `none` | `https://soundofmeme.com/api/mcp` | [soundofmeme.com](https://soundofmeme.com) |
 | **Tatbox AI Tattoo Visualizer MCP** | Frontend & Web | `none` | `https://www.tatbox.ai/api/mcp` | [www.tatbox.ai](https://www.tatbox.ai) |
+| **DomainSense MCP** | Web Data & DNS | `none` | `https://domainsense.org/mcp` | [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) |
 
 ### Agent Skills & Distribution Tools
 
