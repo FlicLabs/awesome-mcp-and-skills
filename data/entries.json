@@ -13,7 +13,15 @@
     "install_cmd": "claude mcp add --transport http mcpmails https://mcpmails.com/mcp",
     "auth_type": "x402",
     "license": "MIT",
-    "tags": ["mcp", "physical-mail", "usps", "certified-mail", "email", "x402", "streamable-http"]
+    "tags": [
+      "mcp",
+      "physical-mail",
+      "usps",
+      "certified-mail",
+      "email",
+      "x402",
+      "streamable-http"
+    ]
   },
   {
     "slug": "mcp-ledger-blitz",
@@ -29,7 +37,14 @@
     "install_cmd": "npx skills add FlicLabs/awesome-mcp-and-skills --skill mcp-ledger-blitz",
     "auth_type": "none",
     "license": "MIT",
-    "tags": ["agent-skills", "mcp-directory", "distribution", "claude-code", "codex", "cursor"]
+    "tags": [
+      "agent-skills",
+      "mcp-directory",
+      "distribution",
+      "claude-code",
+      "codex",
+      "cursor"
+    ]
   },
   {
     "slug": "modelcontextprotocol-servers",
@@ -45,7 +60,12 @@
     "install_cmd": "npx -y @modelcontextprotocol/server-everything",
     "auth_type": "none",
     "license": "MIT",
-    "tags": ["mcp", "reference", "official", "stdio"]
+    "tags": [
+      "mcp",
+      "reference",
+      "official",
+      "stdio"
+    ]
   },
   {
     "slug": "playwright-mcp",
@@ -61,7 +81,13 @@
     "install_cmd": "npx -y @playwright/mcp@latest",
     "auth_type": "none",
     "license": "Apache-2.0",
-    "tags": ["mcp", "playwright", "browser", "testing", "automation"]
+    "tags": [
+      "mcp",
+      "playwright",
+      "browser",
+      "testing",
+      "automation"
+    ]
   },
   {
     "slug": "github-mcp-server",
@@ -77,7 +103,13 @@
     "install_cmd": "docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server",
     "auth_type": "oauth",
     "license": "MIT",
-    "tags": ["mcp", "github", "git", "code", "ci"]
+    "tags": [
+      "mcp",
+      "github",
+      "git",
+      "code",
+      "ci"
+    ]
   },
   {
     "slug": "context7",
@@ -93,7 +125,12 @@
     "install_cmd": "npx -y @upstash/context7-mcp",
     "auth_type": "api_key",
     "license": "MIT",
-    "tags": ["mcp", "docs", "coding", "upstash"]
+    "tags": [
+      "mcp",
+      "docs",
+      "coding",
+      "upstash"
+    ]
   },
   {
     "slug": "chrome-devtools-mcp",
@@ -109,7 +146,13 @@
     "install_cmd": "npx -y chrome-devtools-mcp@latest",
     "auth_type": "none",
     "license": "Apache-2.0",
-    "tags": ["mcp", "chrome", "devtools", "debugging", "browser"]
+    "tags": [
+      "mcp",
+      "chrome",
+      "devtools",
+      "debugging",
+      "browser"
+    ]
   },
   {
     "slug": "cloudflare-mcp",
@@ -125,7 +168,13 @@
     "install_cmd": "npx mcp-remote https://docs.mcp.cloudflare.com/mcp",
     "auth_type": "oauth",
     "license": "Apache-2.0",
-    "tags": ["mcp", "cloudflare", "workers", "cloud", "remote-mcp"]
+    "tags": [
+      "mcp",
+      "cloudflare",
+      "workers",
+      "cloud",
+      "remote-mcp"
+    ]
   },
   {
     "slug": "firecrawl-mcp",
@@ -141,7 +190,13 @@
     "install_cmd": "npx -y firecrawl-mcp",
     "auth_type": "api_key",
     "license": "MIT",
-    "tags": ["mcp", "scraping", "crawling", "web", "markdown"]
+    "tags": [
+      "mcp",
+      "scraping",
+      "crawling",
+      "web",
+      "markdown"
+    ]
   },
   {
     "slug": "notion-mcp",
@@ -157,7 +212,12 @@
     "install_cmd": "npx -y @notionhq/notion-mcp-server",
     "auth_type": "api_key",
     "license": "MIT",
-    "tags": ["mcp", "notion", "docs", "productivity"]
+    "tags": [
+      "mcp",
+      "notion",
+      "docs",
+      "productivity"
+    ]
   },
   {
     "slug": "supabase-mcp",
@@ -173,7 +233,12 @@
     "install_cmd": "npx -y @supabase/mcp-server-supabase@latest",
     "auth_type": "oauth",
     "license": "Apache-2.0",
-    "tags": ["mcp", "supabase", "postgres", "database"]
+    "tags": [
+      "mcp",
+      "supabase",
+      "postgres",
+      "database"
+    ]
   },
   {
     "slug": "stripe-ai",
@@ -189,7 +254,13 @@
     "install_cmd": "npx -y @stripe/mcp --tools=all",
     "auth_type": "api_key",
     "license": "MIT",
-    "tags": ["mcp", "stripe", "payments", "billing", "commerce"]
+    "tags": [
+      "mcp",
+      "stripe",
+      "payments",
+      "billing",
+      "commerce"
+    ]
   },
   {
     "slug": "anthropics-skills",
@@ -205,7 +276,12 @@
     "install_cmd": "npx skills add anthropics/skills",
     "auth_type": "none",
     "license": "Apache-2.0",
-    "tags": ["agent-skills", "claude", "claude-code", "official"]
+    "tags": [
+      "agent-skills",
+      "claude",
+      "claude-code",
+      "official"
+    ]
   },
   {
     "slug": "vercel-agent-skills",
@@ -221,7 +297,12 @@
     "install_cmd": "npx skills add vercel-labs/agent-skills",
     "auth_type": "none",
     "license": "MIT",
-    "tags": ["agent-skills", "vercel", "nextjs", "skills-sh"]
+    "tags": [
+      "agent-skills",
+      "vercel",
+      "nextjs",
+      "skills-sh"
+    ]
   },
   {
     "slug": "openai-skills",
@@ -237,7 +318,12 @@
     "install_cmd": "npx skills add openai/skills",
     "auth_type": "none",
     "license": "Apache-2.0",
-    "tags": ["agent-skills", "openai", "codex", "official"]
+    "tags": [
+      "agent-skills",
+      "openai",
+      "codex",
+      "official"
+    ]
   },
   {
     "slug": "x402-protocol",
@@ -253,6 +339,615 @@
     "install_cmd": "npm install @x402/fetch",
     "auth_type": "x402",
     "license": "Apache-2.0",
-    "tags": ["x402", "payments", "usdc", "agentic-commerce", "protocol"]
+    "tags": [
+      "x402",
+      "payments",
+      "usdc",
+      "agentic-commerce",
+      "protocol"
+    ]
+  },
+  {
+    "slug": "escrowmcp",
+    "name": "Escrow MCP (MM)",
+    "kind": "mcp_server",
+    "category": "payments",
+    "tagline": "USDC and Stripe card/bank escrow middleman for deals between people and AI agents.",
+    "description": "Hosted Streamable HTTP MCP server (escrow-mcp v0.3.0) exposing 22 tools for quoting, creating, funding, verifying, and settling USDC on Base or Stripe card/bank escrow deals with automated delivery checks and dispute resolution.",
+    "repo_url": null,
+    "website_url": "https://escrowmcp.org",
+    "mcp_endpoint": "https://escrowmcp.org/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http escrowmcp https://escrowmcp.org/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "escrow",
+      "usdc",
+      "stripe",
+      "payments",
+      "base",
+      "ai-agents",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "humanoids-org",
+    "name": "Humanoids.org Robotics MCP",
+    "kind": "mcp_server",
+    "category": "docs-knowledge",
+    "tagline": "Humanoid robotics engineering calculators, BOM sizing, and OEM comparison database over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (humanoids-org-mcp v3.0.0) exposing 36 engineering and market tools including joint actuator sizing, battery pack sizing, robotics wire and bus estimation, robot comparisons, and public datasets.",
+    "repo_url": null,
+    "website_url": "https://humanoids.org",
+    "mcp_endpoint": "https://humanoids.org/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http humanoids https://humanoids.org/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "robotics",
+      "humanoids",
+      "hardware",
+      "engineering",
+      "bom",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "arcade-fun",
+    "name": "Arcade.fun Game Builder MCP",
+    "kind": "mcp_server",
+    "category": "developer-tools",
+    "tagline": "Build, scaffold, and ship browser arcade games using starters, templates, and handbooks over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (arcade.fun v2.1.0) exposing 32 tools for inspecting game starters, templates, architecture handbooks, and publishing playable web games on Arcade.fun.",
+    "repo_url": null,
+    "website_url": "https://arcade.fun",
+    "mcp_endpoint": "https://arcade.fun/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http arcade-fun https://arcade.fun/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "games",
+      "gamedev",
+      "browser-games",
+      "templates",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "meetful",
+    "name": "Meetful Video & Transcripts MCP",
+    "kind": "mcp_server",
+    "category": "communication",
+    "tagline": "Start meetings, invite participants, and query transcripts, notes, and action items over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (meetful v1.1.0) exposing 30 tools to start meetings, send invites, list meetings, fetch transcripts and structured notes, and pull action items.",
+    "repo_url": null,
+    "website_url": "https://meetful.com",
+    "mcp_endpoint": "https://meetful.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http meetful https://meetful.com/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "meetings",
+      "video",
+      "transcripts",
+      "notes",
+      "productivity",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "mylastwill",
+    "name": "MyLastWill Estate & Bequest MCP",
+    "kind": "mcp_server",
+    "category": "docs-knowledge",
+    "tagline": "State-by-state will requirements, charity lookup, bequest language, and will drafting over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (mylastwill v1.0.0) exposing 15 tools for checking U.S. state will execution rules, looking up IRS-verified charities, generating bequest clauses, and creating free last wills.",
+    "repo_url": null,
+    "website_url": "https://mylastwill.org",
+    "mcp_endpoint": "https://mylastwill.org/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http mylastwill https://mylastwill.org/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "legal",
+      "estate-planning",
+      "wills",
+      "nonprofits",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "songgpt",
+    "name": "SongGPT Studio MCP",
+    "kind": "mcp_server",
+    "category": "agent-workflows",
+    "tagline": "Hearing-enabled AI music generation, radio presets, and song studio management over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (songgpt-studio-mcp v2.0.0) exposing 12 tools to generate AI songs, check render status, inspect song details, list radio presets, and manage user tracks.",
+    "repo_url": "https://github.com/FlicLabs/songgpt-mcp",
+    "website_url": "https://songgpt.com",
+    "mcp_endpoint": "https://be.songgpt.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http songgpt https://be.songgpt.com/mcp",
+    "auth_type": "api_key",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "music",
+      "audio",
+      "ai-music",
+      "creative",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "landosaur",
+    "name": "Landosaur Land Marketplace MCP",
+    "kind": "mcp_server",
+    "category": "payments",
+    "tagline": "Prepare, open, and manage land listings and shared parcel batches on Landosaur over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (landosaur-mcp v1.15.0) exposing 11 tools for preparing land listings, creating and saving shared parcel listing workspaces, and running batch land submissions.",
+    "repo_url": null,
+    "website_url": "https://landosaur.com",
+    "mcp_endpoint": "https://landosaur.com/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http landosaur https://landosaur.com/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "real-estate",
+      "land",
+      "marketplace",
+      "listings",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "syncbook",
+    "name": "SyncBook Network Discovery MCP",
+    "kind": "mcp_server",
+    "category": "agent-workflows",
+    "tagline": "Preview profiles, inspect network graphs, find people, and prepare signups over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (syncbook v0.8.2) exposing 9 public tools for reading connection previews, searching people, exploring network graphs, previewing profiles, and preparing signup flows.",
+    "repo_url": "https://github.com/theguysaccount/syncbook-chatgpt",
+    "website_url": "https://syncbook.org",
+    "mcp_endpoint": "https://syncbook.org/mcp/public",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http syncbook https://syncbook.org/mcp/public",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "networking",
+      "people",
+      "contacts",
+      "graph",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "chartable",
+    "name": "Chartable Data Viz & Podcast MCP",
+    "kind": "mcp_server",
+    "category": "frontend-web",
+    "tagline": "Generate publication-grade SVG charts, animated bar races, and query Apple Podcast charts over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (chartable-mcp v2.1.0) exposing 5 tools to create Economist/FT/NYT/Bloomberg-style SVG charts, list public datasets, search podcasts, fetch podcast charts, and create SmartLinks.",
+    "repo_url": null,
+    "website_url": "https://chartable.org",
+    "mcp_endpoint": "https://chartable.org/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http chartable https://chartable.org/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "charts",
+      "svg",
+      "data-viz",
+      "podcasts",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "venturefellowships",
+    "name": "VentureFellowships Matcher MCP",
+    "kind": "mcp_server",
+    "category": "docs-knowledge",
+    "tagline": "Search 60+ verified startup & hard-tech fellowships, compare terms, and score application memos over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (venturefellowships-mcp v1.1.0) exposing 5 tools to search non-dilutive grants and startup fellowships, compare programs, match founders, and score application memos against committee rubrics.",
+    "repo_url": "https://github.com/theguysaccount/venturefellowships-mcp",
+    "website_url": "https://venturefellowships.com",
+    "mcp_endpoint": "https://venturefellowships.com/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http venturefellowships https://venturefellowships.com/api/mcp",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "startups",
+      "fellowships",
+      "grants",
+      "founders",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "creditable",
+    "name": "Creditable Startup Credits & Investor Routes MCP",
+    "kind": "mcp_server",
+    "category": "docs-knowledge",
+    "tagline": "Search investor routes, cloud credit programs, and validate builder submissions over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (creditable v1.1.0) exposing 5 tools to search investor routes, discover startup cloud credit and builder programs, inspect requirements, and validate submissions.",
+    "repo_url": null,
+    "website_url": "https://creditable.vc",
+    "mcp_endpoint": "https://creditable.vc/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http creditable https://creditable.vc/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "startup-credits",
+      "vc",
+      "investors",
+      "cloud-credits",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "memestudio",
+    "name": "MemeStudio Generator MCP",
+    "kind": "mcp_server",
+    "category": "frontend-web",
+    "tagline": "Browse meme templates, generate captions, alignment charts, and tier lists over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (memestudio v1.0.0) exposing 5 tools to list meme templates, generate meme captions, create shareable meme links, build alignment charts, and produce tier lists.",
+    "repo_url": "https://github.com/theguysaccount/memestudio-mcp",
+    "website_url": "https://memestudio.org",
+    "mcp_endpoint": "https://memestudio.org/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http memestudio https://memestudio.org/api/mcp",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "memes",
+      "images",
+      "social",
+      "creative",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "aifacescan",
+    "name": "AI Face Scan Public MCP",
+    "kind": "mcp_server",
+    "category": "agent-workflows",
+    "tagline": "Public-web reverse photo search API specs, smart-glasses pairing, and benchmark lookup over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (aifacescan v1.0.0) exposing 5 tools for inspecting reverse photo search API specs, supported smart glasses, pairing sessions, pricing plans, and 2026 benchmarks.",
+    "repo_url": null,
+    "website_url": "https://www.aifacescan.org",
+    "mcp_endpoint": "https://www.aifacescan.org/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http aifacescan https://www.aifacescan.org/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "image-search",
+      "safety",
+      "smart-glasses",
+      "vision",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "tellscreen",
+    "name": "Tellscreen Screen-to-Spec MCP",
+    "kind": "mcp_server",
+    "category": "developer-tools",
+    "tagline": "Convert screen recordings and bug-repro videos into timestamped change lists and screenshots over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (tellscreen v1.0.0) exposing 4 tools to convert screen recording links or local videos, trigger recordings, and fetch numbered actionable change lists with keyframe screenshots.",
+    "repo_url": null,
+    "website_url": "https://tellscreen.com",
+    "mcp_endpoint": "https://tellscreen.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http tellscreen https://tellscreen.com/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "video",
+      "screen-recording",
+      "qa",
+      "bug-repro",
+      "developer-tools",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "facesearchai",
+    "name": "FaceSearchAI Public MCP",
+    "kind": "mcp_server",
+    "category": "agent-workflows",
+    "tagline": "Reverse face search API docs, smart-glasses pairing, and plan discovery over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (facesearchai v1.0.0) exposing 4 tools for querying public-web face search API endpoints, supported smart glasses, pairing workflows, and plans.",
+    "repo_url": "https://github.com/FlicLabs/facesearchai-apify-mcp",
+    "website_url": "https://www.facesearchai.com",
+    "mcp_endpoint": "https://www.facesearchai.com/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http facesearchai https://www.facesearchai.com/api/mcp",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "image-search",
+      "osint",
+      "smart-glasses",
+      "vision",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "pediagram",
+    "name": "PeDiagram Architecture & Repo Diagram MCP",
+    "kind": "mcp_server",
+    "category": "developer-tools",
+    "tagline": "Generate architecture diagrams, turn GitHub repositories into system diagrams, and browse templates over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (pediagram-mcp v2.0.0) exposing 3 tools to create custom diagrams, convert code repositories into visual architecture diagrams, and list diagram templates.",
+    "repo_url": "https://github.com/theguysaccount/pediagram-mcp",
+    "website_url": "https://pediagram.org",
+    "mcp_endpoint": "https://pediagram.org/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http pediagram https://pediagram.org/api/mcp",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "diagrams",
+      "architecture",
+      "mermaid",
+      "developer-tools",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "bodymaxxing",
+    "name": "BodyMaxxing Biometrics & PhenoAge MCP",
+    "kind": "mcp_server",
+    "category": "docs-knowledge",
+    "tagline": "Compute Levine (2018) PhenoAge biological age, V-taper body composition, and longevity stack cost over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (bodymaxxing-mcp v1.0.0) exposing 3 zero-auth biometric calculation tools for Levine PhenoAge biological age, V-taper and body composition estimates, and longevity stack cost comparisons.",
+    "repo_url": null,
+    "website_url": "https://bodymaxxing.org",
+    "mcp_endpoint": "https://bodymaxxing.org/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http bodymaxxing https://bodymaxxing.org/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "health",
+      "biometrics",
+      "longevity",
+      "phenoage",
+      "calculators",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "protext",
+    "name": "Protext OIDC Portable AI Memory MCP",
+    "kind": "mcp_server",
+    "category": "cloud-infrastructure",
+    "tagline": "Open OIDC portable AI memory protocol spec and discovery endpoints over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (protext-mcp v0.1.0) exposing 3 tools to read the PROTEXT/0.1 protocol specification, fetch OIDC discovery configuration, and list public documentation pages.",
+    "repo_url": "https://github.com/FlicLabs/protext",
+    "website_url": "https://protext.org",
+    "mcp_endpoint": "https://protext.org/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http protext https://protext.org/api/mcp",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "oidc",
+      "identity",
+      "ai-memory",
+      "protocol",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "droid-org",
+    "name": "Droid Open Robotics & Automation MCP",
+    "kind": "mcp_server",
+    "category": "agent-workflows",
+    "tagline": "Explore open robotics platforms, warehouse automation readiness tools, and pilot quotes over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (droid-robotics-mcp v1.0.0) exposing 3 tools for browsing open robotics hardware platforms, automation audit calculators, and pilot booking/quoting links.",
+    "repo_url": null,
+    "website_url": "https://droid.org",
+    "mcp_endpoint": "https://droid.org/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http droid https://droid.org/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "robotics",
+      "automation",
+      "hardware",
+      "roi",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "flichire",
+    "name": "FlicHire Video Editor Recruiting MCP",
+    "kind": "mcp_server",
+    "category": "agent-workflows",
+    "tagline": "Search video-editing hiring playbooks, match creator workflows, and fetch booking/checkout links over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (flichire v1.0.0) exposing 3 tools to search editing hiring guides, match creator production workflows to vetted editor profiles, and retrieve direct hiring links.",
+    "repo_url": null,
+    "website_url": "https://www.flichire.com",
+    "mcp_endpoint": "https://www.flichire.com/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http flichire https://www.flichire.com/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "hiring",
+      "video-editing",
+      "creators",
+      "recruiting",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "corpvance",
+    "name": "Corpvance AI Engineering Studio MCP",
+    "kind": "mcp_server",
+    "category": "developer-tools",
+    "tagline": "Query enterprise AI engineering services, past projects, and ROI audit booking options over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (corpvance v1.0.0) exposing 3 tools to inspect enterprise AI engineering services, search shipped client projects, and fetch consultation and audit booking links.",
+    "repo_url": null,
+    "website_url": "https://www.corpvance.com",
+    "mcp_endpoint": "https://www.corpvance.com/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http corpvance https://www.corpvance.com/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "ai-engineering",
+      "enterprise",
+      "consulting",
+      "audits",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "deepvid",
+    "name": "Deepvid AI Cinema & Keyframe MCP",
+    "kind": "mcp_server",
+    "category": "frontend-web",
+    "tagline": "Inspect AI cinema video, FLUX keyframe, voiceover capabilities, and credit plans over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (deepvid-ai-mcp v1.0.0) exposing 3 tools to inspect Deepvid AI video/keyframe/voiceover studio capabilities, credit pack pricing, and public documentation.",
+    "repo_url": null,
+    "website_url": "https://deepvid.ai",
+    "mcp_endpoint": "https://deepvid.ai/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http deepvid https://deepvid.ai/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "video",
+      "ai-video",
+      "keyframes",
+      "creative",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "bloxbuilder",
+    "name": "BloxBuilder Roblox Studio Luau MCP",
+    "kind": "mcp_server",
+    "category": "developer-tools",
+    "tagline": "Roblox Studio AI Luau assistant capabilities, plugin install steps, and plan specs over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (bloxbuilder-mcp v1.0.0) exposing 3 tools for Roblox Studio Luau code-generation capabilities, plugin installation steps, and Pro/Studio pricing plans.",
+    "repo_url": null,
+    "website_url": "https://www.bloxbuilder.org",
+    "mcp_endpoint": "https://www.bloxbuilder.org/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http bloxbuilder https://www.bloxbuilder.org/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "roblox",
+      "luau",
+      "gamedev",
+      "coding-assistant",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "tellavibe",
+    "name": "Tellavibe Interactive Story Studio MCP",
+    "kind": "mcp_server",
+    "category": "frontend-web",
+    "tagline": "Browse interactive visual story themes, creative modes, and studio plans over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (tellavibe v1.0.0) exposing 3 tools to list Tellavibe themes and storytelling modes, fetch studio overview details, and check pricing plans.",
+    "repo_url": null,
+    "website_url": "https://tellavibe.com",
+    "mcp_endpoint": "https://tellavibe.com/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http tellavibe https://tellavibe.com/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "storytelling",
+      "creative",
+      "ai-media",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "soundofmeme",
+    "name": "Sound of Meme AI Song Studio MCP",
+    "kind": "mcp_server",
+    "category": "frontend-web",
+    "tagline": "Discover AI meme song workflows, creator guides, and credit plans over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (soundofmeme-mcp v1.0.0) exposing 3 tools for Sound of Meme overview, pricing plans, and creator workflow guides.",
+    "repo_url": null,
+    "website_url": "https://soundofmeme.com",
+    "mcp_endpoint": "https://soundofmeme.com/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http soundofmeme https://soundofmeme.com/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "music",
+      "memes",
+      "audio",
+      "ai-music",
+      "streamable-http"
+    ]
+  },
+  {
+    "slug": "tatbox",
+    "name": "Tatbox AI Tattoo Visualizer MCP",
+    "kind": "mcp_server",
+    "category": "frontend-web",
+    "tagline": "Explore AI tattoo design styles, placement visualization overview, and pass pricing over MCP.",
+    "description": "Hosted Streamable HTTP MCP server (tatbox-mcp v1.0.0) exposing 3 tools to inspect Tatbox visualizer capabilities, browse tattoo art styles, and view pass pricing.",
+    "repo_url": null,
+    "website_url": "https://www.tatbox.ai",
+    "mcp_endpoint": "https://www.tatbox.ai/api/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http tatbox https://www.tatbox.ai/api/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "design",
+      "tattoo",
+      "visualizer",
+      "ai-art",
+      "streamable-http"
+    ]
   }
 ]

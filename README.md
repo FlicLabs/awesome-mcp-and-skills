@@ -72,6 +72,32 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Notion MCP Server** | Productivity | `api_key` | `npx -y @notionhq/notion-mcp-server` | [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) |
 | **Supabase MCP** | Databases | `oauth` | `https://mcp.supabase.com/mcp` | [supabase/mcp](https://github.com/supabase/mcp) |
 | **Stripe AI & MCP Toolkit** | Payments | `api_key` | `https://mcp.stripe.com` | [stripe/ai](https://github.com/stripe/ai) |
+| **Escrow MCP (MM)** | Payments & Commerce | `none` | `https://escrowmcp.org/mcp` | [escrowmcp.org](https://escrowmcp.org) |
+| **Humanoids.org Robotics MCP** | Docs & Knowledge | `none` | `https://humanoids.org/api/mcp` | [humanoids.org](https://humanoids.org) |
+| **Arcade.fun Game Builder MCP** | Developer Tools | `none` | `https://arcade.fun/mcp` | [arcade.fun](https://arcade.fun) |
+| **Meetful Video & Transcripts MCP** | Communication & Mail | `none` | `https://meetful.com/mcp` | [meetful.com](https://meetful.com) |
+| **MyLastWill Estate & Bequest MCP** | Docs & Knowledge | `none` | `https://mylastwill.org/mcp` | [mylastwill.org](https://mylastwill.org) |
+| **SongGPT Studio MCP** | Agent Workflows | `api_key` | `https://be.songgpt.com/mcp` | [FlicLabs/songgpt-mcp](https://github.com/FlicLabs/songgpt-mcp) |
+| **Landosaur Land Marketplace MCP** | Payments & Commerce | `none` | `https://landosaur.com/api/mcp` | [landosaur.com](https://landosaur.com) |
+| **SyncBook Network Discovery MCP** | Agent Workflows | `none` | `https://syncbook.org/mcp/public` | [theguysaccount/syncbook-chatgpt](https://github.com/theguysaccount/syncbook-chatgpt) |
+| **Chartable Data Viz & Podcast MCP** | Frontend & Web | `none` | `https://chartable.org/api/mcp` | [chartable.org](https://chartable.org) |
+| **VentureFellowships Matcher MCP** | Docs & Knowledge | `none` | `https://venturefellowships.com/api/mcp` | [theguysaccount/venturefellowships-mcp](https://github.com/theguysaccount/venturefellowships-mcp) |
+| **Creditable Startup Credits & Investor Routes MCP** | Docs & Knowledge | `none` | `https://creditable.vc/mcp` | [creditable.vc](https://creditable.vc) |
+| **MemeStudio Generator MCP** | Frontend & Web | `none` | `https://memestudio.org/api/mcp` | [theguysaccount/memestudio-mcp](https://github.com/theguysaccount/memestudio-mcp) |
+| **AI Face Scan Public MCP** | Agent Workflows | `none` | `https://www.aifacescan.org/api/mcp` | [www.aifacescan.org](https://www.aifacescan.org) |
+| **Tellscreen Screen-to-Spec MCP** | Developer Tools | `none` | `https://tellscreen.com/mcp` | [tellscreen.com](https://tellscreen.com) |
+| **FaceSearchAI Public MCP** | Agent Workflows | `none` | `https://www.facesearchai.com/api/mcp` | [FlicLabs/facesearchai-apify-mcp](https://github.com/FlicLabs/facesearchai-apify-mcp) |
+| **PeDiagram Architecture & Repo Diagram MCP** | Developer Tools | `none` | `https://pediagram.org/api/mcp` | [theguysaccount/pediagram-mcp](https://github.com/theguysaccount/pediagram-mcp) |
+| **BodyMaxxing Biometrics & PhenoAge MCP** | Docs & Knowledge | `none` | `https://bodymaxxing.org/api/mcp` | [bodymaxxing.org](https://bodymaxxing.org) |
+| **Protext OIDC Portable AI Memory MCP** | Cloud & Infrastructure | `none` | `https://protext.org/api/mcp` | [FlicLabs/protext](https://github.com/FlicLabs/protext) |
+| **Droid Open Robotics & Automation MCP** | Agent Workflows | `none` | `https://droid.org/api/mcp` | [droid.org](https://droid.org) |
+| **FlicHire Video Editor Recruiting MCP** | Agent Workflows | `none` | `https://www.flichire.com/api/mcp` | [www.flichire.com](https://www.flichire.com) |
+| **Corpvance AI Engineering Studio MCP** | Developer Tools | `none` | `https://www.corpvance.com/api/mcp` | [www.corpvance.com](https://www.corpvance.com) |
+| **Deepvid AI Cinema & Keyframe MCP** | Frontend & Web | `none` | `https://deepvid.ai/api/mcp` | [deepvid.ai](https://deepvid.ai) |
+| **BloxBuilder Roblox Studio Luau MCP** | Developer Tools | `none` | `https://www.bloxbuilder.org/api/mcp` | [www.bloxbuilder.org](https://www.bloxbuilder.org) |
+| **Tellavibe Interactive Story Studio MCP** | Frontend & Web | `none` | `https://tellavibe.com/api/mcp` | [tellavibe.com](https://tellavibe.com) |
+| **Sound of Meme AI Song Studio MCP** | Frontend & Web | `none` | `https://soundofmeme.com/api/mcp` | [soundofmeme.com](https://soundofmeme.com) |
+| **Tatbox AI Tattoo Visualizer MCP** | Frontend & Web | `none` | `https://www.tatbox.ai/api/mcp` | [www.tatbox.ai](https://www.tatbox.ai) |
 
 ### Agent Skills & Distribution Tools
 
