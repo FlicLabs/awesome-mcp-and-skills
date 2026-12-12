@@ -1,7 +1,7 @@
 # Awesome MCP Servers, Agent Skills & HTTP x402 Ledger
 
 [![Validate Ledger & Skills](https://github.com/FlicLabs/awesome-mcp-and-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/FlicLabs/awesome-mcp-and-skills/actions/workflows/validate.yml)
-[![Open Web Directory](https://img.shields.io/badge/Live_Directory-mcpmails.com%2Fdirectory-E54524)](https://mcpmails.com/directory)
+[![Listed on MCPMails Open Directory](https://mcpmails.com/directory/badge/mcp-ledger-blitz.svg)](https://mcpmails.com/directory/mcp-ledger-blitz)
 [![Submit Free](https://img.shields.io/badge/Submit_Free-Get_Badge_%2B_$5_Credit-141210)](https://mcpmails.com/directory/submit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 

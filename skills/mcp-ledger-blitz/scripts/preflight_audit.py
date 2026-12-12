@@ -546,8 +546,8 @@ def submit_to_mcpmails_directory(args: argparse.Namespace, repo_meta: dict[str, 
     description = args.description or repo_meta.get("description") or ""
     if not name:
         raise ValueError("--name (or --repo) is required for directory submission")
-    if not description:
-        raise ValueError("--description is required (or must exist on GitHub repo)")
+    if not description or len(description.strip()) < 15:
+        raise ValueError("--description is required and must be at least 15 characters")
     if not (repo_url or args.website_url or args.mcp_endpoint):
         raise ValueError("Provide at least one of --repo, --website-url, or --mcp-endpoint")
 
@@ -558,6 +558,7 @@ def submit_to_mcpmails_directory(args: argparse.Namespace, repo_meta: dict[str, 
     default_tagline = description if len(description) <= 120 else description[:117].rsplit(" ", 1)[0].rstrip(" ,;:-") + "..."
     payload: dict[str, Any] = {
         "name": name,
+        "slug": args.slug or None,
         "kind": args.kind,
         "tagline": args.tagline or default_tagline,
         "description": description,
@@ -571,7 +572,7 @@ def submit_to_mcpmails_directory(args: argparse.Namespace, repo_meta: dict[str, 
         "tags": tags,
         "submitter_email": args.email,
         "submitter_name": args.submitter_name or None,
-        "marketing_opt_in": 0 if args.no_marketing_opt_in else 1,
+        "marketing_opt_in": not args.no_marketing_opt_in,
         "source": "skill_cli",
     }
     payload = {k: v for k, v in payload.items() if v is not None and v != ""}
@@ -595,6 +596,12 @@ def submit_to_mcpmails_directory(args: argparse.Namespace, repo_meta: dict[str, 
             return json.loads(body)
     except urllib.error.HTTPError as exc:
         err_body = exc.read().decode("utf-8", errors="replace")
+        try:
+            parsed = json.loads(err_body)
+            if isinstance(parsed, dict):
+                return {"ok": False, "status": exc.code, **parsed}
+        except json.JSONDecodeError:
+            pass
         return {"ok": False, "status": exc.code, "error": err_body}
     except urllib.error.URLError as exc:
         return {"ok": False, "error": str(exc)}
@@ -658,6 +665,7 @@ def main() -> int:
     parser.add_argument("--email", help="Submitter email (required for --submit-mcpmails-directory)")
     parser.add_argument("--submitter-name", help="Submitter name")
     parser.add_argument("--name", help="Project display name")
+    parser.add_argument("--slug", help="Optional custom URL slug for /directory/<slug>")
     parser.add_argument("--kind", default="mcp_server", choices=["mcp_server", "agent_skill", "plugin", "x402_api"], help="Listing kind")
     parser.add_argument("--tagline", help="Short one-line tagline")
     parser.add_argument("--description", help="Concise factual project description")
