@@ -537,6 +537,13 @@ def evaluate_ledgers(
     }
 
 
+def is_github_https_url(url: str | None) -> bool:
+    if not url:
+        return False
+    parsed = urllib.parse.urlparse(url)
+    return parsed.scheme == "https" and parsed.hostname in ("github.com", "www.github.com")
+
+
 def submit_to_mcpmails_directory(args: argparse.Namespace, repo_meta: dict[str, Any]) -> dict[str, Any]:
     if not args.email:
         raise ValueError("--email is required when using --submit-mcpmails-directory")
@@ -563,7 +570,7 @@ def submit_to_mcpmails_directory(args: argparse.Namespace, repo_meta: dict[str, 
         "tagline": args.tagline or default_tagline,
         "description": description,
         "category": args.category,
-        "repo_url": repo_url if repo_url and "github.com/" in repo_url else None,
+        "repo_url": repo_url if is_github_https_url(repo_url) else None,
         "website_url": args.website_url or repo_meta.get("homepage") or None,
         "mcp_endpoint": args.mcp_endpoint or None,
         "x402_endpoint": args.x402_endpoint or None,
