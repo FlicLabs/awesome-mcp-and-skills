@@ -1,0 +1,17 @@
+{
+  "name": "awesome-mcp-and-skills",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "hello@mcpmails.com"
+  },
+  "metadata": {
+    "description": "Open MCP Servers, Agent Skills & HTTP x402 Ledger plus the reusable mcp-ledger-blitz distribution skill and preflight audit CLI."
+  },
+  "plugins": [
+    {
+      "name": "mcp-ledger-blitz",
+      "source": ".",
+      "description": "Audit multi-client auto-discovery manifests and distribute any MCP server, Agent Skill, OpenClaw plugin, or HTTP x402 API across 150+ verified GitHub ledgers and 50+ audited open-web registries."
+    }
+  ]
+}

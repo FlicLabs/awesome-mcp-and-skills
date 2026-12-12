@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "awesome-mcp-and-skills",
+  "owner": {
+    "name": "FlicLabs",
+    "email": "hello@mcpmails.com",
+    "url": "https://mcpmails.com/directory"
+  },
+  "metadata": {
+    "description": "Open MCP Servers, Agent Skills & HTTP x402 Ledger plus the reusable mcp-ledger-blitz distribution skill and preflight audit CLI.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mcp-ledger-blitz",
+      "source": "./",
+      "description": "Audit multi-client auto-discovery manifests and distribute any MCP server, Agent Skill, OpenClaw plugin, or HTTP x402 API across 150+ verified GitHub ledgers and 50+ audited open-web registries.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FlicLabs",
+        "email": "hello@mcpmails.com",
+        "url": "https://mcpmails.com/directory"
+      },
+      "homepage": "https://mcpmails.com/directory",
+      "repository": "https://github.com/FlicLabs/awesome-mcp-and-skills",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "mcp",
+        "agent-skills",
+        "awesome-mcp",
+        "mcp-directory",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "openclaw",
+        "x402",
+        "distribution"
+      ],
+      "strict": true
+    }
+  ]
+}

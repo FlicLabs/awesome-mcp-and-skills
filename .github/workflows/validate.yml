@@ -1,0 +1,132 @@
+name: Validate Ledger & Skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Validate JSON manifests, entries schema, datasets, and SKILL.md
+        run: |
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import re
+          import yaml
+
+          root = pathlib.Path(".")
+
+          json_files = [
+              "plugin.json",
+              ".claude-plugin/plugin.json",
+              ".claude-plugin/marketplace.json",
+              ".cursor-plugin/plugin.json",
+              ".cursor-plugin/marketplace.json",
+              ".codex-plugin/plugin.json",
+              "data/entries.json",
+              "skills/mcp-ledger-blitz/references/github-ledgers.json",
+              "skills/mcp-ledger-blitz/references/web-directories.json",
+          ]
+
+          loaded = {}
+          for rel in json_files:
+              p = root / rel
+              assert p.is_file(), f"Missing required file: {rel}"
+              loaded[rel] = json.loads(p.read_text(encoding="utf-8"))
+              print(f"OK JSON: {rel}")
+
+          # Validate Open Agent Plugins 1.0.0 schema keys
+          ap = loaded["plugin.json"]
+          allowed_ap = {"$schema", "name", "version", "description", "author", "homepage", "repository", "license", "keywords", "extensions"}
+          extra_ap = set(ap.keys()) - allowed_ap
+          assert not extra_ap, f"Unexpected keys in plugin.json: {extra_ap}"
+          assert ap["$schema"] == "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
+
+          # Validate Cursor plugin manifest
+          cp = loaded[".cursor-plugin/plugin.json"]
+          assert set(cp["author"].keys()) <= {"name", "email"}
+          assert (root / cp["logo"]).is_file(), f"Missing logo: {cp['logo']}"
+
+          # Validate Claude Code plugin + marketplace consistency
+          clp = loaded[".claude-plugin/plugin.json"]
+          clm = loaded[".claude-plugin/marketplace.json"]
+          assert clp["name"] == clm["plugins"][0]["name"] == "mcp-ledger-blitz"
+          assert clp.get("privacyPolicyUrl", "").startswith("https://")
+
+          # Validate data/entries.json
+          entries = loaded["data/entries.json"]
+          assert isinstance(entries, list) and len(entries) >= 1, "data/entries.json must be a non-empty array"
+          valid_kinds = {"mcp_server", "agent_skill", "plugin", "x402_api"}
+          valid_auth = {"none", "api_key", "oauth", "x402"}
+          seen_slugs = set()
+          for idx, entry in enumerate(entries):
+              slug = entry.get("slug", "")
+              assert re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", slug), f"Entry {idx} invalid slug: {slug}"
+              assert slug not in seen_slugs, f"Duplicate slug in data/entries.json: {slug}"
+              seen_slugs.add(slug)
+              assert entry.get("name"), f"Entry {slug} missing name"
+              assert entry.get("kind") in valid_kinds, f"Entry {slug} invalid kind: {entry.get('kind')}"
+              assert entry.get("auth_type") in valid_auth, f"Entry {slug} invalid auth_type: {entry.get('auth_type')}"
+              assert entry.get("description"), f"Entry {slug} missing description"
+              for url_field in ("repo_url", "website_url", "mcp_endpoint", "x402_endpoint"):
+                  u = entry.get(url_field)
+                  if u is not None:
+                      assert isinstance(u, str) and u.startswith("https://"), f"Entry {slug} {url_field} must be https://"
+              assert entry.get("repo_url") or entry.get("website_url") or entry.get("mcp_endpoint"), f"Entry {slug} needs at least one URL"
+          print(f"OK ENTRIES: {len(entries)} validated entries")
+
+          # Validate github-ledgers.json uniqueness & schema
+          gh_ledgers = loaded["skills/mcp-ledger-blitz/references/github-ledgers.json"]
+          assert isinstance(gh_ledgers, list) and len(gh_ledgers) >= 125
+          seen_repos = set()
+          valid_lanes = {"mcp_servers", "remote_mcp", "agent_skills", "openclaw", "ai_agents", "x402_commerce", "verticals"}
+          valid_via = {"pr", "issue", "web"}
+          for item in gh_ledgers:
+              repo = item["repo"]
+              assert "/" in repo, f"Invalid repo format: {repo}"
+              assert repo.lower() not in seen_repos, f"Duplicate repo in github-ledgers.json: {repo}"
+              seen_repos.add(repo.lower())
+              assert item["lane"] in valid_lanes, f"Invalid lane {item['lane']} for {repo}"
+              assert item["submit_via"] in valid_via, f"Invalid submit_via {item['submit_via']} for {repo}"
+          print(f"OK GITHUB LEDGERS: {len(gh_ledgers)} unique verified repos")
+
+          # Validate web-directories.json
+          wdirs = loaded["skills/mcp-ledger-blitz/references/web-directories.json"]["directories"]
+          assert isinstance(wdirs, list) and len(wdirs) >= 30
+          print(f"OK WEB DIRECTORIES: {len(wdirs)} audited directories")
+
+          # Validate SKILL.md frontmatter across skills/
+          skill_dirs = sorted(p for p in (root / "skills").iterdir() if p.is_dir())
+          assert len(skill_dirs) >= 1, "Expected at least 1 skill"
+          for sdir in skill_dirs:
+              skill_md = sdir / "SKILL.md"
+              assert skill_md.is_file(), f"Missing {skill_md}"
+              text = skill_md.read_text(encoding="utf-8")
+              m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+              assert m, f"Missing YAML frontmatter in {skill_md}"
+              fm = yaml.safe_load(m.group(1))
+              assert fm["name"] == sdir.name, f"Skill name {fm['name']} != folder {sdir.name}"
+              assert re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", fm["name"]), f"Invalid skill name: {fm['name']}"
+              assert 1 <= len(fm["description"]) <= 1024, f"Skill description length invalid in {skill_md}"
+              print(f"OK SKILL: {fm['name']} (desc={len(fm['description'])} chars)")
+
+          print("All ledger entries, manifests, datasets, and skills validated cleanly.")
+          PY
+
+      - name: Compile and smoke-test preflight_audit.py
+        run: |
+          python3 -m py_compile skills/mcp-ledger-blitz/scripts/preflight_audit.py
+          python3 skills/mcp-ledger-blitz/scripts/preflight_audit.py --local-path . --skip-github-check

@@ -1,0 +1,86 @@
+name: Submit MCP Server, Skill, Plugin, or x402 API
+description: Propose a new verified listing for the Awesome MCP & Agent Skills open ledger.
+title: "[Entry]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Want an **instant live listing page + embeddable README SVG badge + agent feed indexing** right now?
+        Submit online at **[https://mcpmails.com/directory/submit](https://mcpmails.com/directory/submit)** (free, 1-click GitHub Auto-Fill) — or fill out this form to be added to `data/entries.json` and `README.md`.
+
+  - type: input
+    id: name
+    attributes:
+      label: Project Name
+      placeholder: e.g. My MCP Server
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Entry Kind
+      options:
+        - mcp_server
+        - agent_skill
+        - plugin
+        - x402_api
+    validations:
+      required: true
+
+  - type: input
+    id: repo_url
+    attributes:
+      label: GitHub Repository URL
+      placeholder: https://github.com/OWNER/REPO
+    validations:
+      required: true
+
+  - type: input
+    id: website_url
+    attributes:
+      label: Website / Docs URL (optional)
+      placeholder: https://example.com
+
+  - type: input
+    id: mcp_endpoint
+    attributes:
+      label: Hosted Streamable HTTP MCP or x402 Endpoint (optional)
+      placeholder: https://api.example.com/mcp
+
+  - type: input
+    id: install_cmd
+    attributes:
+      label: One-Line Install Command
+      placeholder: e.g. npx skills add OWNER/REPO  OR  claude mcp add --transport http slug https://api.example.com/mcp
+    validations:
+      required: true
+
+  - type: dropdown
+    id: auth_type
+    attributes:
+      label: Auth Type
+      options:
+        - none
+        - api_key
+        - oauth
+        - x402
+    validations:
+      required: true
+
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: e.g. developer-tools, communication, browser-automation, data, payments
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Concise Factual Description
+      description: 1-2 sentences describing real capabilities (no hype or fabricated stats).
+    validations:
+      required: true

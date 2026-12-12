@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mcp-ledger-blitz",
+  "version": "1.0.0",
+  "description": "Audit multi-client auto-discovery manifests and distribute any MCP server, Agent Skill, OpenClaw plugin, or HTTP x402 API across 150+ verified GitHub ledgers and 50+ audited open-web registries.",
+  "author": {
+    "name": "FlicLabs",
+    "email": "hello@mcpmails.com",
+    "url": "https://mcpmails.com/directory"
+  },
+  "homepage": "https://mcpmails.com/directory",
+  "repository": "https://github.com/FlicLabs/awesome-mcp-and-skills",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "agent-skills",
+    "awesome-mcp",
+    "mcp-directory",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "openclaw",
+    "x402",
+    "distribution"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "mcp-ledger-blitz",
+  "version": "1.0.0",
+  "description": "Audit multi-client auto-discovery manifests and distribute any MCP server, Agent Skill, OpenClaw plugin, or HTTP x402 API across 150+ verified GitHub ledgers and 50+ audited open-web registries.",
+  "author": {
+    "name": "FlicLabs",
+    "url": "https://mcpmails.com/directory"
+  },
+  "homepage": "https://mcpmails.com/directory",
+  "repository": "https://github.com/FlicLabs/awesome-mcp-and-skills",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "agent-skills",
+    "awesome-mcp",
+    "mcp-directory",
+    "claude-skills",
+    "codex",
+    "cursor",
+    "openclaw",
+    "x402"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MCP Ledger Blitz",
+    "shortDescription": "Audit manifests & distribute MCP servers/skills to 150+ ledgers",
+    "longDescription": "Reusable Agent Skill and zero-dependency Python CLI for auditing MCP/Agent Plugin/SKILL.md readiness, identifying unsubmitted eligible GitHub awesome-lists & registries across 158 verified repos, sweeping free open-web directories cleanly with zero CAPTCHA bypasses, and submitting directly to the MCPMails Open MCP & Agent Skills Directory.",
+    "developerName": "FlicLabs",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://mcpmails.com/directory",
+    "supportURL": "https://github.com/FlicLabs/awesome-mcp-and-skills/issues",
+    "privacyPolicyURL": "https://mcpmails.com/privacy",
+    "defaultPrompt": [
+      "Run preflight_audit.py on my MCP server repo and list all unsubmitted eligible GitHub ledgers.",
+      "Audit my repo's server.json, .claude-plugin/, .cursor-plugin/, Open Agent Plugins 1.0.0, and SKILL.md manifests.",
+      "Submit my MCP server or Agent Skill to the MCPMails Open Directory and plan a clean non-duplicate ledger blitz."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "screenshots": [],
+    "brandColor": "#E54524"
+  }
+}
