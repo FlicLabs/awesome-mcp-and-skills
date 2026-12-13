@@ -1675,5 +1675,31 @@
       "team-intelligence",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "lead-scorer-outreach",
+    "name": "Lead Scorer Outreach",
+    "kind": "plugin",
+    "category": "agent-workflows",
+    "tagline": "Run B2B marketing and sales from your AI agent.",
+    "description": "The NYMPHAR.AI plugin bundles 32 workflow skills and the OAuth Streamable HTTP MCP connector. Monitor market conversations, schedule approved LinkedIn content, score prospects for each offer, prepare outreach, and track opportunities through close. Standard MCP tools are available on the free plan. Some enrichment tools consume credits.",
+    "repo_url": "https://github.com/nymphar-ai/lead-scorer-plugin",
+    "website_url": "https://lead-scorer.com/plugin",
+    "mcp_endpoint": "https://mcp.lead-scorer.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "/plugin marketplace add nymphar-ai/lead-scorer-plugin\n/plugin install lead-scorer-outreach@lead-scorer",
+    "auth_type": "oauth",
+    "license": "Proprietary",
+    "tags": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "marketing",
+      "sales",
+      "crm",
+      "mcp",
+      "oauth",
+      "streamable-http"
+    ]
   }
 ]

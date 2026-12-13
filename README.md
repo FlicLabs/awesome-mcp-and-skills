@@ -138,6 +138,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Anthropic Official Agent Skills** | Agent Skills | `npx skills add anthropics/skills` | [anthropics/skills](https://github.com/anthropics/skills) |
 | **Vercel Official Agent Skills** | Agent Skills | `npx skills add vercel-labs/agent-skills` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | **OpenAI Codex Skills Catalog** | Agent Skills | `npx skills add openai/skills` | [openai/skills](https://github.com/openai/skills) |
+| **[Lead Scorer Outreach](https://lead-scorer.com/plugin)** | B2B Marketing & Sales | `/plugin marketplace add nymphar-ai/lead-scorer-plugin` then `/plugin install lead-scorer-outreach@lead-scorer` | [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) |
 
 ### HTTP x402 & Agentic Commerce
 
