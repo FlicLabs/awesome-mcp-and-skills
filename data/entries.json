@@ -586,8 +586,8 @@
     "name": "Creditable Startup Credits & Investor Routes MCP",
     "kind": "mcp_server",
     "category": "docs-knowledge",
-    "tagline": "Search investor routes, cloud credit programs, and validate builder submissions over MCP.",
-    "description": "Hosted Streamable HTTP MCP server (creditable v1.1.0) exposing 5 tools to search investor routes, discover startup cloud credit and builder programs, inspect requirements, and validate submissions.",
+    "tagline": "Find pre-seed pitch routes, compare startup credits and check a Creditable application.",
+    "description": "The official Creditable v1.2.0 MCP server has five tools for early-stage fundraising. Search investor application routes, find startup credits or cohorts, read program terms and validate an application without saving. Submit a project to Creditable only with the founder’s approval.",
     "repo_url": "https://github.com/FlicLabs/creditable-mcp",
     "website_url": "https://creditable.vc",
     "mcp_endpoint": "https://creditable.vc/mcp",
@@ -600,6 +600,9 @@
       "startup-credits",
       "vc",
       "investors",
+      "pre-seed",
+      "pitch-deck",
+      "agent-skills",
       "cloud-credits",
       "streamable-http"
     ]
