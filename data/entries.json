@@ -979,6 +979,111 @@
     ]
   },
   {
+    "slug": "americav2",
+    "name": "America V2 MCP",
+    "kind": "mcp_server",
+    "category": "data-search",
+    "tagline": "Search U.S. campaign finance, foreign principal and inspector general records.",
+    "description": "Search U.S. campaign finance, foreign principal and inspector general records. The Streamable HTTP endpoint exposes 4 tools, including get_investigation_overview, search_public_records, list_top_contractor_pacs.",
+    "website_url": "https://www.americav2.org",
+    "mcp_endpoint": "https://www.americav2.org/api/mcp",
+    "install_cmd": "claude mcp add --transport http americav2 https://www.americav2.org/api/mcp",
+    "auth_type": "none",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "civic-data",
+      "campaign-finance"
+    ],
+    "repo_url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "x402_endpoint": null,
+    "license": "MIT"
+  },
+  {
+    "slug": "cci-university",
+    "name": "CCI University MCP",
+    "kind": "mcp_server",
+    "category": "docs-knowledge",
+    "tagline": "Explore creator and entrepreneurship courses, weekly projects, fees and admissions in Mumbai.",
+    "description": "Explore creator and entrepreneurship courses, weekly projects, fees and admissions in Mumbai. The Streamable HTTP endpoint exposes 5 tools, including cci_overview, cci_courses, cci_pricing.",
+    "website_url": "https://cci.university",
+    "mcp_endpoint": "https://cci.university/api/mcp",
+    "install_cmd": "claude mcp add --transport http cci-university https://cci.university/api/mcp",
+    "auth_type": "none",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "education",
+      "entrepreneurship"
+    ],
+    "repo_url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "x402_endpoint": null,
+    "license": "MIT"
+  },
+  {
+    "slug": "chicksstarter",
+    "name": "ChickStarter MCP",
+    "kind": "mcp_server",
+    "category": "payments-commerce",
+    "tagline": "Explore pitch kits, listing options and sponsorships for women-led startups.",
+    "description": "Explore pitch kits, listing options and sponsorships for women-led startups. The Streamable HTTP endpoint exposes 3 tools, including get_pricing_and_checkout, get_platform_overview, read_llms_guide.",
+    "website_url": "https://www.chicksstarter.com",
+    "mcp_endpoint": "https://www.chicksstarter.com/api/mcp",
+    "install_cmd": "claude mcp add --transport http chicksstarter https://www.chicksstarter.com/api/mcp",
+    "auth_type": "none",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "startups",
+      "pitch-kits"
+    ],
+    "repo_url": "https://github.com/FlicLabs/persist-portfolio-mcp",
+    "x402_endpoint": null,
+    "license": "MIT"
+  },
+  {
+    "slug": "clipsmartai",
+    "name": "ClipSmartAI MCP",
+    "kind": "mcp_server",
+    "category": "agent-workflows",
+    "tagline": "Suggest transcript clips, find podcast hooks and generate vertical FFmpeg crop commands.",
+    "description": "Suggest transcript clips, find podcast hooks and generate vertical FFmpeg crop commands. The Streamable HTTP endpoint exposes 5 tools, including analyze_viral_hooks, generate_ffmpeg_9x16, compare_ai_clippers.",
+    "website_url": "https://clipsmartai.com",
+    "mcp_endpoint": "https://clipsmartai.com/api/mcp",
+    "install_cmd": "claude mcp add --transport http clipsmartai https://clipsmartai.com/api/mcp",
+    "auth_type": "none",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "video",
+      "podcasts"
+    ],
+    "repo_url": "https://github.com/FlicLabs/clipsmartai-mcp",
+    "x402_endpoint": null,
+    "license": "MIT"
+  },
+  {
+    "slug": "findthatdude",
+    "name": "FindThatDude MCP",
+    "kind": "mcp_server",
+    "category": "security-auth",
+    "tagline": "Review dating scam signals and redacted messages. Heuristic matches do not establish identity or fraud.",
+    "description": "Review dating scam signals and redacted messages. Heuristic matches do not establish identity or fraud. The Streamable HTTP endpoint exposes 6 tools, including score_catfish_signals, check_username_footprint, analyze_phone_pattern.",
+    "website_url": "https://findthatdude.org",
+    "mcp_endpoint": "https://findthatdude.org/api/mcp",
+    "install_cmd": "claude mcp add --transport http findthatdude https://findthatdude.org/api/mcp",
+    "auth_type": "none",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "dating-safety",
+      "scam-awareness"
+    ],
+    "repo_url": "https://github.com/theguysaccount/findthatdude-mcp",
+    "x402_endpoint": null,
+    "license": "MIT"
+  },
+  {
     "slug": "familyunit",
     "name": "FamilyUnit U.S. Census Surname MCP",
     "kind": "mcp_server",
