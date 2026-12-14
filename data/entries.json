@@ -1780,5 +1780,29 @@
       "team-intelligence",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "awe",
+    "name": "awe",
+    "kind": "mcp_server",
+    "category": "productivity",
+    "tagline": "Personal assistant MCP — memory, calendar, mail, files, reminders, and browser errands on your computer.",
+    "description": "Personal assistant MCP — memory, calendar, mail, files, reminders, and browser errands on your computer. Remote Streamable HTTP + OAuth endpoint at https://mcp.awe.run/mcp. Docs: https://awe.run/mcp/. Official registry: run.awe/awe.",
+    "repo_url": "https://github.com/awehq/awe-mcp",
+    "website_url": "https://awe.run/mcp/",
+    "mcp_endpoint": "https://mcp.awe.run/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http awe https://mcp.awe.run/mcp",
+    "auth_type": "oauth",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "oauth",
+      "memory",
+      "productivity",
+      "calendar",
+      "mail"
+    ]
   }
 ]

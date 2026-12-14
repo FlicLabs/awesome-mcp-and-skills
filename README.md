@@ -70,6 +70,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Cloudflare MCP Servers** | Cloud & Edge | `oauth` | `https://docs.mcp.cloudflare.com/mcp` | [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) |
 | **Firecrawl MCP Server** | Web Data & Scraping | `api_key` | `npx -y firecrawl-mcp` | [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) |
 | **Notion MCP Server** | Productivity | `api_key` | `npx -y @notionhq/notion-mcp-server` | [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) |
+| **awe** | Productivity | `oauth` | `https://mcp.awe.run/mcp` | [awehq/awe-mcp](https://github.com/awehq/awe-mcp) |
 | **Supabase MCP** | Databases | `oauth` | `https://mcp.supabase.com/mcp` | [supabase/mcp](https://github.com/supabase/mcp) |
 | **Stripe AI & MCP Toolkit** | Payments | `api_key` | `https://mcp.stripe.com` | [stripe/ai](https://github.com/stripe/ai) |
 | **Escrow MCP (MM)** | Payments & Commerce | `none` | `https://escrowmcp.org/mcp` | [FlicLabs/escrowmcp-mcp](https://github.com/FlicLabs/escrowmcp-mcp) |
