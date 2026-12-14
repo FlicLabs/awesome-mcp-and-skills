@@ -1780,5 +1780,28 @@
       "team-intelligence",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "aident-loadout",
+    "name": "Aident Loadout",
+    "kind": "mcp_server",
+    "category": "developer-tools",
+    "tagline": "Remote MCP server that gives AI agents your connected apps and 400+ expert-built Skills through one setup.",
+    "description": "Hosted Streamable HTTP MCP server with OAuth sign-in. Connects Codex, Claude Code, Cursor, ChatGPT and other MCP clients to the apps you connect once plus 400+ expert-built Skills. Credentials stay in Aident Vault and every action is logged in Audit.",
+    "repo_url": "https://github.com/Aident-AI/aident-skill",
+    "website_url": "https://aident.ai",
+    "mcp_endpoint": "https://loadout.aident.ai/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http aident-loadout https://loadout.aident.ai/mcp",
+    "auth_type": "oauth",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "ai-agents",
+      "agent-skills",
+      "integrations",
+      "oauth"
+    ]
   }
 ]
