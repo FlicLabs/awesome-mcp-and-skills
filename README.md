@@ -98,6 +98,11 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Tellavibe Interactive Story Studio MCP** | Frontend & Web | `none` | `https://tellavibe.com/api/mcp` | [tellavibe.com](https://tellavibe.com) |
 | **Sound of Meme AI Song Studio MCP** | Frontend & Web | `none` | `https://soundofmeme.com/api/mcp` | [soundofmeme.com](https://soundofmeme.com) |
 | **Tatbox AI Tattoo Visualizer MCP** | Frontend & Web | `none` | `https://www.tatbox.ai/api/mcp` | [www.tatbox.ai](https://www.tatbox.ai) |
+| **America V2 MCP** | Data & Search | `none` | `https://www.americav2.org/api/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **CCI University MCP** | Docs & Knowledge | `none` | `https://cci.university/api/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **ChickStarter MCP** | Payments & Commerce | `none` | `https://www.chicksstarter.com/api/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **ClipSmartAI MCP** | Agent Workflows | `none` | `https://clipsmartai.com/api/mcp` | [FlicLabs/clipsmartai-mcp](https://github.com/FlicLabs/clipsmartai-mcp) |
+| **FindThatDude MCP** | Security & Auth | `none` | `https://findthatdude.org/api/mcp` | [theguysaccount/findthatdude-mcp](https://github.com/theguysaccount/findthatdude-mcp) |
 | **FamilyUnit U.S. Census Surname MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **Charitology Global Charity Index MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **MedUnlock Orphaned Pharmacopoeia MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
