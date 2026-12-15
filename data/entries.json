@@ -1780,5 +1780,28 @@
       "team-intelligence",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "health-vietnam",
+    "name": "Health Vietnam Clinical & Nutrition MCP",
+    "kind": "mcp_server",
+    "category": "data-search",
+    "tagline": "Zero-auth Remote MCP, 5 SKILL.md clinical/nutrition skills, 16 web calculators, and 15-language health directory.",
+    "description": "Zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) exposing 5 read-only clinical tools (8-language medical search, 2-level knowledge graph, and 13 clinical calculators) paired with 5 installable SKILL.md agent skills, 16 browser-private calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c), and a CC BY 4.0 15-language directory.",
+    "repo_url": "https://github.com/healthvietnam/healthvietnam.com",
+    "website_url": "https://healthvietnam.com/en/ai-agent",
+    "mcp_endpoint": "https://healthvietnam.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp",
+    "auth_type": "none",
+    "license": "CC-BY-4.0",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "healthcare",
+      "clinical-calculators",
+      "agent-skills",
+      "multilingual"
+    ]
   }
 ]
