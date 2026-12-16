@@ -134,6 +134,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Workplete AI Workflow Automation MCP** | Agent Workflows | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **Colabio Engineering Workspace MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **DomainSense MCP** | Web Data & DNS | `none` | `https://domainsense.org/mcp` | [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) |
+| **AutoCat Scan** | Developer Tools | `none` | `npx -y github:ij8055563-wq/Autocat-mec` | [ij8055563-wq/Autocat-mec](https://github.com/ij8055563-wq/Autocat-mec) |
 
 ### Agent Skills & Distribution Tools
 

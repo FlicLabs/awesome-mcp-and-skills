@@ -1780,5 +1780,26 @@
       "team-intelligence",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "autocat-scan",
+    "name": "AutoCat Scan",
+    "kind": "mcp_server",
+    "category": "developer-tools",
+    "tagline": "Read-only Solana token scanner: price, liquidity, mint/freeze authority, holders, RugCheck score and error lookup",
+    "description": "Local stdio MCP server (Node.js, MIT, no API key or wallet) that takes a Solana token address and returns price, liquidity, mint and freeze authority, holder concentration and a RugCheck risk score, and explains 50 common Solana and Anchor errors with the cause and the next step.",
+    "repo_url": "https://github.com/ij8055563-wq/Autocat-mec",
+    "website_url": "https://autocatsol.com/",
+    "mcp_endpoint": null,
+    "x402_endpoint": null,
+    "install_cmd": "npx -y github:ij8055563-wq/Autocat-mec",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "stdio",
+      "solana",
+      "security"
+    ]
   }
 ]
