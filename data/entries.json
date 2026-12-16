@@ -1780,5 +1780,33 @@
       "team-intelligence",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "usps-mail-mcp",
+    "name": "USPS Physical Mail & Handwritten Letters MCP",
+    "kind": "mcp_server",
+    "category": "communication",
+    "tagline": "Zero-API-key MCP server & skill for USPS letters ($2.49), Handwritten Letters ($5.99), Certified Mail & postcards.",
+    "description": "Zero-API-key Streamable HTTP MCP server (https://mcpmails.com/mcp/physical) and zero-dependency Node.js stdio CLI (npx -y github:FlicLabs/usps-mail-mcp) exposing 17 physical USPS mail tools plus the usps-physical-mail Agent Skill. Send First-Class letters ($2.49), Handwritten Letters in windowless envelopes with real Forever stamps ($5.99), USPS Certified Mail + Electronic Return Receipt ($12.99), 4x6/6x9/6x11 photo postcards ($1.99), self-mailers, and EDDM carrier-route drops with instant 300 DPI proofs and 1-click Stripe Checkout or HTTP x402 Base Mainnet USDC settlement.",
+    "repo_url": "https://github.com/FlicLabs/usps-mail-mcp",
+    "website_url": "https://mcpmails.com/physical",
+    "mcp_endpoint": "https://mcpmails.com/mcp/physical",
+    "x402_endpoint": "https://mcpmails.com/api/physical/x402/pay",
+    "install_cmd": "claude mcp add --transport http usps-mail https://mcpmails.com/mcp/physical",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "physical-mail",
+      "usps",
+      "handwritten-letters",
+      "certified-mail",
+      "postcards",
+      "eddm",
+      "x402",
+      "stripe",
+      "agent-skills",
+      "streamable-http"
+    ]
   }
 ]

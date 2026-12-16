@@ -134,6 +134,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Workplete AI Workflow Automation MCP** | Agent Workflows | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **Colabio Engineering Workspace MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **DomainSense MCP** | Web Data & DNS | `none` | `https://domainsense.org/mcp` | [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) |
+| **USPS Physical Mail & Handwritten Letters MCP** | Communication & Physical Mail | `none` (pay-per-piece via Stripe or x402) | `https://mcpmails.com/mcp/physical` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
 
 ### Agent Skills & Distribution Tools
 
@@ -143,6 +144,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Anthropic Official Agent Skills** | Agent Skills | `npx skills add anthropics/skills` | [anthropics/skills](https://github.com/anthropics/skills) |
 | **Vercel Official Agent Skills** | Agent Skills | `npx skills add vercel-labs/agent-skills` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | **OpenAI Codex Skills Catalog** | Agent Skills | `npx skills add openai/skills` | [openai/skills](https://github.com/openai/skills) |
+| **USPS Physical Mail Skill** | Communication & Physical Mail | `npx skills add FlicLabs/usps-mail-mcp` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
 
 ### HTTP x402 & Agentic Commerce
 
