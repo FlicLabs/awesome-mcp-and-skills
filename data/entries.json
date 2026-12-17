@@ -1834,5 +1834,30 @@
       "shopping",
       "agent-skills"
     ]
+  },
+  {
+    "slug": "softos",
+    "name": "SoftOS",
+    "kind": "mcp_server",
+    "category": "docs-knowledge",
+    "tagline": "Local-first personal AI OS & 12-tool stdio MCP server with versioned memory, MLX dreaming, Privacy Shield & P2P sync.",
+    "description": "MIT-licensed local-first personal AI OS and 12-tool stdio MCP server (Python 3.10+; macOS Apple Silicon, Linux, Windows/WSL2) with versioned fact memory, SHA-256 deletion lineage, Apple Silicon MLX KL+ORPO LoRA dreaming, fail-closed Ring 2 Privacy Shield, and AES-256-GCM P2P Flashdrive sync. Docs: https://softos.org/mcp.",
+    "repo_url": "https://github.com/theguysaccount/softos",
+    "website_url": "https://softos.org",
+    "mcp_endpoint": null,
+    "x402_endpoint": null,
+    "install_cmd": "curl -fsSL https://softos.org/install.sh | sh && softos mcp serve",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "stdio",
+      "python",
+      "local-first",
+      "memory",
+      "mlx",
+      "privacy",
+      "p2p-sync"
+    ]
   }
 ]

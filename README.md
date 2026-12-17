@@ -136,6 +136,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **DomainSense MCP** | Web Data & DNS | `none` | `https://domainsense.org/mcp` | [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) |
 | **USPS Physical Mail & Handwritten Letters MCP** | Communication & Physical Mail | `none` (pay-per-piece via Stripe or x402) | `https://mcpmails.com/mcp/physical` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
 | **GiftAnalyzer (Santa as a Service) MCP** | Payments & Commerce | `none` (5 free tools; paid AI via Stripe or x402) | `https://giftanalyzer.com/mcp` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
+| **SoftOS** | Docs & Knowledge | `none` | `curl -fsSL https://softos.org/install.sh \| sh && softos mcp serve` | [theguysaccount/softos](https://github.com/theguysaccount/softos) |
 
 ### Agent Skills & Distribution Tools
 
