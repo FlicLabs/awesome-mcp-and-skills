@@ -1808,5 +1808,31 @@
       "agent-skills",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "giftanalyzer",
+    "name": "GiftAnalyzer (Santa as a Service) MCP",
+    "kind": "mcp_server",
+    "category": "payments-commerce",
+    "tagline": "Remote AI gift finder MCP & HTTP x402 server curating real eBay, Etsy, Amazon & Books gifts.",
+    "description": "Remote Streamable HTTP MCP server (https://giftanalyzer.com/mcp, official MCP Registry com.giftanalyzer/giftanalyzer) and HTTP x402 Base Mainnet USDC API that analyzes public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and 2026 shipping deadlines. Exposes 5 free discovery/browse/shipping/checkout tools plus 3 paid AI tools ($0.15-$0.50 USDC via x402 or Stripe passes from $9) and a bundled giftanalyzer Agent Skill.",
+    "repo_url": "https://github.com/theguysaccount/giftanalyzer-mcp",
+    "website_url": "https://giftanalyzer.com/mcp-server",
+    "mcp_endpoint": "https://giftanalyzer.com/mcp",
+    "x402_endpoint": "https://giftanalyzer.com/api/x402/curate",
+    "install_cmd": "claude mcp add --transport http giftanalyzer https://giftanalyzer.com/mcp",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "x402",
+      "base-usdc",
+      "stripe",
+      "ecommerce",
+      "gift-finder",
+      "shopping",
+      "agent-skills"
+    ]
   }
 ]
