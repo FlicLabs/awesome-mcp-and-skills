@@ -1808,5 +1808,30 @@
       "agent-skills",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "sipiteno-agent-prechecks",
+    "name": "Sipiteno agent pre-checks (x402)",
+    "kind": "mcp_server",
+    "category": "payments",
+    "tagline": "Remote MCP server of pay-per-call pre-checks for agents: EU VAT, IBAN, OFAC, Greek myDATA",
+    "description": "Remote MCP server (Streamable HTTP) exposing Sipiteno pay-per-call tools over x402 and MPP. Flagship pre-checks: EU VAT check via VIES ($0.01), IBAN check ($0.005), OFAC sanctions screen ($0.005) and Greek myDATA invoice precheck ($0.01). Each flagship check has a free preview endpoint that returns charged:false. No API key. Operated by Sipiteno Ltd.",
+    "repo_url": "https://github.com/Sipi-bot/sipiteno-mcp",
+    "website_url": "https://sipiteno.com",
+    "mcp_endpoint": "https://sipiteno.com/mcp",
+    "x402_endpoint": "https://sipiteno.com/api/x402/vat-check",
+    "install_cmd": "claude mcp add --transport http sipiteno https://sipiteno.com/mcp",
+    "auth_type": "x402",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "x402",
+      "mpp",
+      "vat",
+      "iban",
+      "sanctions",
+      "mydata",
+      "streamable-http"
+    ]
   }
 ]

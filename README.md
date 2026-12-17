@@ -135,6 +135,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Colabio Engineering Workspace MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **DomainSense MCP** | Web Data & DNS | `none` | `https://domainsense.org/mcp` | [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) |
 | **USPS Physical Mail & Handwritten Letters MCP** | Communication & Physical Mail | `none` (pay-per-piece via Stripe or x402) | `https://mcpmails.com/mcp/physical` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
+| **Sipiteno agent pre-checks (x402)** | Payments & Commerce | `x402` | `https://sipiteno.com/mcp` | [Sipi-bot/sipiteno-mcp](https://github.com/Sipi-bot/sipiteno-mcp) |
 
 ### Agent Skills & Distribution Tools
 
