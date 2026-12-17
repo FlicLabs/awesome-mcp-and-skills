@@ -587,7 +587,7 @@
     "kind": "mcp_server",
     "category": "docs-knowledge",
     "tagline": "Find pre-seed pitch routes, compare startup credits and check a Creditable application.",
-    "description": "The official Creditable v1.2.0 MCP server has five tools for early-stage fundraising. Search investor application routes, find startup credits or cohorts, read program terms and validate an application without saving. Submit a project to Creditable only with the founder’s approval.",
+    "description": "The official Creditable v1.2.0 MCP server has five tools for early-stage fundraising. Search investor application routes, find startup credits or cohorts, read program terms and validate an application without saving. Submit a project to Creditable only with the founder\u2019s approval.",
     "repo_url": "https://github.com/FlicLabs/creditable-mcp",
     "website_url": "https://creditable.vc",
     "mcp_endpoint": "https://creditable.vc/mcp",
@@ -1833,6 +1833,30 @@
       "gift-finder",
       "shopping",
       "agent-skills"
+    ]
+  },
+  {
+    "slug": "magic-hour-mcp",
+    "name": "Magic Hour MCP",
+    "kind": "mcp_server",
+    "category": "creative-media",
+    "tagline": "Official MCP server for AI video, image, and audio generation and editing via Magic Hour.",
+    "description": "Official Magic Hour Model Context Protocol (MCP) server exposing hosted Streamable HTTP (https://mcp.magichour.ai/) and local stdio modes for AI video, image, and audio creation and editing (text-to-video, image-to-video, lip sync, AI image editor, voice generation and cloning) with OAuth 2.1 or Bearer API key authentication.",
+    "repo_url": "https://github.com/magichourhq/magic-hour-mcp",
+    "website_url": "https://magichour.ai/mcp",
+    "mcp_endpoint": "https://mcp.magichour.ai/",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http magic-hour https://mcp.magichour.ai/",
+    "auth_type": "oauth",
+    "license": "Apache-2.0",
+    "tags": [
+      "mcp",
+      "video-generation",
+      "image-generation",
+      "audio",
+      "lip-sync",
+      "streamable-http",
+      "oauth"
     ]
   }
 ]

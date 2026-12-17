@@ -155,6 +155,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **HTTP x402 Protocol** | Payments Protocol | `npm install @x402/fetch` | [x402-foundation/x402](https://github.com/x402-foundation/x402) |
 | **MCPMails Physical Mail x402 Router** | Physical USPS Mail | `https://mcpmails.com/api/physical/x402/pay` | [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) |
 | **GiftAnalyzer x402 Gift Curation API** | Payments & Commerce | `https://giftanalyzer.com/api/x402/curate` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
+| **Magic Hour MCP** | Creative & Media | `oauth` / `api_key` | `https://mcp.magichour.ai/` | [magichourhq/magic-hour-mcp](https://github.com/magichourhq/magic-hour-mcp) |
 
 ---
 
