@@ -1808,5 +1808,30 @@
       "agent-skills",
       "streamable-http"
     ]
+  },
+  {
+    "slug": "radarbg-agent-tools",
+    "name": "RadarBG Agent Tools",
+    "kind": "mcp_server",
+    "category": "data-search",
+    "tagline": "Hosted MCP server with 1,105 deterministic finance, EU compliance, KYB and crypto tools; free trial then x402 pay-per-call.",
+    "description": "Hosted Streamable HTTP MCP server (https://radarbg.com/mcp) exposing 1,105 deterministic business, finance and compliance tools: EU VAT/VIES, IBAN validation, KYB/sanctions/LEI, SEPA pain.001, e-invoice EN 16931, HS codes, PDF/web extraction, Polymarket/Kalshi and crypto safety. Anonymous initialize + tools/list return HTTP 200; free 100-call trial key at POST https://radarbg.com/api/trial-key; metered x402 pay-per-call in USDC on Base/Arbitrum/Polygon/Avalanche/Solana across 1,165 declared resources.",
+    "repo_url": "https://github.com/Radarbg/radar-mcp-server",
+    "website_url": "https://radarbg.com/static/reports/radar-mcp/index.html",
+    "mcp_endpoint": "https://radarbg.com/mcp",
+    "x402_endpoint": "https://radarbg.com/.well-known/x402",
+    "install_cmd": "claude mcp add --transport http radarbg-agent-tools https://radarbg.com/mcp",
+    "auth_type": "x402",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "x402",
+      "finance",
+      "eu-vat",
+      "kyb",
+      "crypto",
+      "data-search"
+    ]
   }
 ]
