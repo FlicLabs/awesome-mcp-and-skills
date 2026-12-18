@@ -1251,17 +1251,17 @@
   },
   {
     "slug": "geminilaunch",
-    "name": "GeminiLaunch AI Site Publishing MCP",
+    "name": "GeminiLaunch — Free AI Website Hosting MCP",
     "kind": "mcp_server",
     "category": "cloud-infrastructure",
-    "tagline": "AI website publishing & hosting guides for ChatGPT, Claude, and Gemini generated sites.",
-    "description": "Hosted zero-auth Streamable HTTP MCP server (geminilaunch-mcp v1.0.0) exposing 4 live tools (get_pricing_and_checkout, read_llms_guide, search_geminilaunch_pages, fetch_page_summary) backed by live https://geminilaunch.com data and 4 verified pricing/Stripe checkout plans.",
-    "repo_url": "https://github.com/FlicLabs/persist-portfolio-mcp",
-    "website_url": "https://geminilaunch.com",
-    "mcp_endpoint": "https://rsio-portfolio-mcp.cuelayer.workers.dev/geminilaunch/mcp",
+    "tagline": "Publish HTML, React (JSX), and static ZIP websites to live HTTPS URLs via MCP (Free: 3 sites, 20 publishes/day).",
+    "description": "Remote Streamable HTTP MCP server (v1.1.0, OAuth 2.1 + API key) exposing 11 live publishing and domain tools (publish_site, update_site, list_sites, get_site, delete_project, set_seo_metadata, list_domains, add_domain, check_domain, attach_domain, detach_domain). Free plan includes 3 live HTTPS sites, 20 MCP publishes/day, and free SSL; custom domains from Lite ($4/mo annual / $5/mo monthly).",
+    "repo_url": "https://github.com/FlicLabs/agent-skills",
+    "website_url": "https://www.geminilaunch.com/mcp",
+    "mcp_endpoint": "https://www.geminilaunch.com/api/mcp",
     "x402_endpoint": null,
-    "install_cmd": "claude mcp add --transport http geminilaunch https://rsio-portfolio-mcp.cuelayer.workers.dev/geminilaunch/mcp",
-    "auth_type": "none",
+    "install_cmd": "claude mcp add --transport http geminilaunch https://www.geminilaunch.com/api/mcp",
+    "auth_type": "oauth",
     "license": "MIT",
     "tags": [
       "mcp",
@@ -1269,7 +1269,10 @@
       "static-sites",
       "ai-websites",
       "deployment",
-      "streamable-http"
+      "streamable-http",
+      "free-hosting",
+      "react",
+      "html"
     ]
   },
   {
