@@ -78,7 +78,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Meetful Video & Transcripts MCP** | Communication & Mail | `none` | `https://meetful.com/mcp` | [FlicLabs/meetful-mcp](https://github.com/FlicLabs/meetful-mcp) |
 | **MyLastWill Estate & Bequest MCP** | Docs & Knowledge | `none` | `https://mylastwill.org/mcp` | [FlicLabs/mylastwill-mcp](https://github.com/FlicLabs/mylastwill-mcp) |
 | **SongGPT Studio MCP** | Agent Workflows | `api_key` | `https://be.songgpt.com/mcp` | [FlicLabs/songgpt-mcp](https://github.com/FlicLabs/songgpt-mcp) |
-| **Landosaur Land Marketplace MCP** | Payments & Commerce | `none` | `https://landosaur.com/api/mcp/` | [FlicLabs/landosaur-mcp](https://github.com/FlicLabs/landosaur-mcp) |
+| **Landosaur MCP · Land search, parcel checks and shared drafts** | Payments & Commerce | `none` | `https://landosaur.com/api/mcp/` | [FlicLabs/landosaur-mcp](https://github.com/FlicLabs/landosaur-mcp) |
 | **SyncBook Network Discovery MCP** | Agent Workflows | `none` | `https://syncbook.org/mcp/public` | [theguysaccount/syncbook-chatgpt](https://github.com/theguysaccount/syncbook-chatgpt) |
 | **Chartable — Chart SVGs & Podcast SmartLinks** | Frontend & Web | `none` | `https://chartable.org/api/mcp` | [FlicLabs/chartable-mcp](https://github.com/FlicLabs/chartable-mcp) |
 | **VentureFellowships** | Docs & Knowledge | `none` | `https://venturefellowships.com/api/mcp` | [theguysaccount/venturefellowships-mcp](https://github.com/theguysaccount/venturefellowships-mcp) |
