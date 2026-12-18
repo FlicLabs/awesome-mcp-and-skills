@@ -86,7 +86,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **MemeStudio MCP** | Frontend & Web | `none` | `https://memestudio.org/api/mcp` | [theguysaccount/memestudio-mcp](https://github.com/theguysaccount/memestudio-mcp) |
 | **AI Face Scan Public MCP** | Agent Workflows | `none` | `https://www.aifacescan.org/api/mcp` | [www.aifacescan.org](https://www.aifacescan.org) |
 | **Tellscreen MCP for screen recordings and change lists** | Developer Tools | `none` | `https://tellscreen.com/mcp` | [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) |
-| **FaceSearchAI Public MCP** | Agent Workflows | `none` | `https://www.facesearchai.com/api/mcp` | [FlicLabs/facesearchai-apify-mcp](https://github.com/FlicLabs/facesearchai-apify-mcp) |
+| **FaceSearchAI Public MCP** | Agent Workflows | `none` | `https://www.facesearchai.com/api/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **PeDiagram MCP** | Developer Tools | Free syntax and SQL, $5 for 25 AI diagrams | `https://pediagram.org/api/mcp` | [theguysaccount/pediagram-mcp](https://github.com/theguysaccount/pediagram-mcp) |
 | **BodyMaxxing — PhenoAge, Body Composition & Cost Estimates** | Docs & Knowledge | `none` | `https://bodymaxxing.org/api/mcp` | [FlicLabs/bodymaxxing-mcp](https://github.com/FlicLabs/bodymaxxing-mcp) |
 | **Protext — OpenID Connect Portable AI Memory & Context Vault MCP** | Cloud & Infrastructure | `none` | `https://protext.org/api/mcp` | [FlicLabs/protext](https://github.com/FlicLabs/protext) |
