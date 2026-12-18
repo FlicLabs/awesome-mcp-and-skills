@@ -89,7 +89,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **FaceSearchAI Public MCP** | Agent Workflows | `none` | `https://www.facesearchai.com/api/mcp` | [FlicLabs/facesearchai-apify-mcp](https://github.com/FlicLabs/facesearchai-apify-mcp) |
 | **PeDiagram MCP** | Developer Tools | Free syntax and SQL, $5 for 25 AI diagrams | `https://pediagram.org/api/mcp` | [theguysaccount/pediagram-mcp](https://github.com/theguysaccount/pediagram-mcp) |
 | **BodyMaxxing — PhenoAge, Body Composition & Cost Estimates** | Docs & Knowledge | `none` | `https://bodymaxxing.org/api/mcp` | [FlicLabs/bodymaxxing-mcp](https://github.com/FlicLabs/bodymaxxing-mcp) |
-| **Protext OIDC Portable AI Memory MCP** | Cloud & Infrastructure | `none` | `https://protext.org/api/mcp` | [FlicLabs/protext](https://github.com/FlicLabs/protext) |
+| **Protext — OpenID Connect Portable AI Memory & Context Vault MCP** | Cloud & Infrastructure | `none` | `https://protext.org/api/mcp` | [FlicLabs/protext](https://github.com/FlicLabs/protext) |
 | **Droid Open Robotics & Automation MCP** | Agent Workflows | `none` | `https://droid.org/api/mcp` | [droid.org](https://droid.org) |
 | **FlicHire Video Editor Recruiting MCP** | Agent Workflows | `none` | `https://www.flichire.com/api/mcp` | [www.flichire.com](https://www.flichire.com) |
 | **Corpvance AI Engineering Studio MCP** | Developer Tools | `none` | `https://www.corpvance.com/api/mcp` | [www.corpvance.com](https://www.corpvance.com) |
@@ -107,7 +107,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Charitology Global Charity Index MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **MedUnlock Orphaned Pharmacopoeia MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **FraudBad Government Spending Fraud MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/fraudbad/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
-| **Congress Atlas 119th Congress MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/congressatlas/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
+| **Congress Atlas MCP** | Docs & Knowledge | `none` | `https://www.congressatlas.org/api/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **Prophet Ventures Ripeness Board MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/prophetventures/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **The Situation Monitor Live Threat MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/thesituationmonitor/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **GeminiLaunch — Free AI Website Hosting MCP** | Cloud & Infrastructure | `oauth` | `https://www.geminilaunch.com/api/mcp` | [FlicLabs/agent-skills](https://github.com/FlicLabs/agent-skills) |
