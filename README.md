@@ -138,7 +138,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **GiftAnalyzer MCP** | Payments & Commerce | Free previews, paid AI via Stripe or signed Base USDC | `https://giftanalyzer.com/mcp` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
 | **3NDGAM3 MCP** | Docs & Knowledge | `none` | `https://3ndgam3.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 | **Election.org MCP** | Legal & Civic | `none` | `https://election.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
-| **EndWageSlavery MCP** | Finance & Venture | `none` | `https://endwageslavery.com/api/mcp` | [Website](https://endwageslavery.com) |
+| **EndWageSlavery MCP** | Finance & Venture | `none` | `https://endwageslavery.com/api/mcp` | [Website](https://endwageslavery.com/mcp) |
 | **ImpactLine MCP** | Legal & Civic | `none` | `https://app.impactline.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 | **Internets.fun MCP** | Gaming & Creative | room token for messages | `https://internets.fun/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 | **NewSatoshi Commons MCP** | Docs & Knowledge | `none` | `https://commons.newsatoshi.org/mcp` | [theguysaccount/newsatoshi-commons](https://github.com/theguysaccount/newsatoshi-commons) |
