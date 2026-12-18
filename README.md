@@ -80,7 +80,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **SongGPT Studio MCP** | Agent Workflows | `api_key` | `https://be.songgpt.com/mcp` | [FlicLabs/songgpt-mcp](https://github.com/FlicLabs/songgpt-mcp) |
 | **Landosaur Land Marketplace MCP** | Payments & Commerce | `none` | `https://landosaur.com/api/mcp/` | [FlicLabs/landosaur-mcp](https://github.com/FlicLabs/landosaur-mcp) |
 | **SyncBook Network Discovery MCP** | Agent Workflows | `none` | `https://syncbook.org/mcp/public` | [theguysaccount/syncbook-chatgpt](https://github.com/theguysaccount/syncbook-chatgpt) |
-| **Chartable Data Viz & Podcast MCP** | Frontend & Web | `none` | `https://chartable.org/api/mcp` | [FlicLabs/chartable-mcp](https://github.com/FlicLabs/chartable-mcp) |
+| **Chartable — Chart SVGs & Podcast SmartLinks** | Frontend & Web | `none` | `https://chartable.org/api/mcp` | [FlicLabs/chartable-mcp](https://github.com/FlicLabs/chartable-mcp) |
 | **VentureFellowships Matcher MCP** | Docs & Knowledge | `none` | `https://venturefellowships.com/api/mcp` | [theguysaccount/venturefellowships-mcp](https://github.com/theguysaccount/venturefellowships-mcp) |
 | **Creditable Startup Credits & Investor Routes MCP** | Docs & Knowledge | `none` | `https://creditable.vc/mcp` | [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp) |
 | **MemeStudio MCP** | Frontend & Web | `none` | `https://memestudio.org/api/mcp` | [theguysaccount/memestudio-mcp](https://github.com/theguysaccount/memestudio-mcp) |
@@ -88,7 +88,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Tellscreen Screen-to-Spec MCP** | Developer Tools | `none` | `https://tellscreen.com/mcp` | [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) |
 | **FaceSearchAI Public MCP** | Agent Workflows | `none` | `https://www.facesearchai.com/api/mcp` | [FlicLabs/facesearchai-apify-mcp](https://github.com/FlicLabs/facesearchai-apify-mcp) |
 | **PeDiagram MCP** | Developer Tools | Free syntax and SQL, $5 for 25 AI diagrams | `https://pediagram.org/api/mcp` | [theguysaccount/pediagram-mcp](https://github.com/theguysaccount/pediagram-mcp) |
-| **BodyMaxxing Biometrics & PhenoAge MCP** | Docs & Knowledge | `none` | `https://bodymaxxing.org/api/mcp` | [FlicLabs/bodymaxxing-mcp](https://github.com/FlicLabs/bodymaxxing-mcp) |
+| **BodyMaxxing — PhenoAge, Body Composition & Cost Estimates** | Docs & Knowledge | `none` | `https://bodymaxxing.org/api/mcp` | [FlicLabs/bodymaxxing-mcp](https://github.com/FlicLabs/bodymaxxing-mcp) |
 | **Protext OIDC Portable AI Memory MCP** | Cloud & Infrastructure | `none` | `https://protext.org/api/mcp` | [FlicLabs/protext](https://github.com/FlicLabs/protext) |
 | **Droid Open Robotics & Automation MCP** | Agent Workflows | `none` | `https://droid.org/api/mcp` | [droid.org](https://droid.org) |
 | **FlicHire Video Editor Recruiting MCP** | Agent Workflows | `none` | `https://www.flichire.com/api/mcp` | [www.flichire.com](https://www.flichire.com) |
@@ -102,7 +102,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **CCI University MCP** | Docs & Knowledge | `none` | `https://cci.university/api/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **ChickStarter MCP** | Payments & Commerce | `none` | `https://www.chicksstarter.com/api/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **ClipSmartAI MCP** | Agent Workflows | `none` | `https://clipsmartai.com/api/mcp` | [FlicLabs/clipsmartai-mcp](https://github.com/FlicLabs/clipsmartai-mcp) |
-| **FindThatDude MCP** | Security & Auth | `none` | `https://findthatdude.org/api/mcp` | [theguysaccount/findthatdude-mcp](https://github.com/theguysaccount/findthatdude-mcp) |
+| **FindThatDude Dating Safety & OSINT** | Security & Auth | `none` | `https://findthatdude.org/api/mcp` | [theguysaccount/findthatdude-mcp](https://github.com/theguysaccount/findthatdude-mcp) |
 | **FamilyUnit U.S. Census Surname MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/familyunit/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **Charitology Global Charity Index MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/charitology/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **MedUnlock Orphaned Pharmacopoeia MCP** | Docs & Knowledge | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/medunlock/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
