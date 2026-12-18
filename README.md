@@ -137,10 +137,10 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **USPS Physical Mail & Handwritten Letters MCP** | Communication & Physical Mail | Get free USPS quotes and PDF proofs. Pay with Stripe or USDC on Base to send mail. | `https://mcpmails.com/mcp/physical` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
 | **GiftAnalyzer MCP** | Payments & Commerce | Free previews, paid AI via Stripe or signed Base USDC | `https://giftanalyzer.com/mcp` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
 | **3NDGAM3 MCP** | Docs & Knowledge | `none` | `https://3ndgam3.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
-| **Election.org MCP** | Legal & Civic | `none` | `https://election.org/api/mcp` | [theguysaccount/election-org-public-record](https://github.com/theguysaccount/election-org-public-record) |
+| **Election.org MCP** | Legal & Civic | `none` | `https://election.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 | **EndWageSlavery MCP** | Finance & Venture | `none` | `https://endwageslavery.com/api/mcp` | [Website](https://endwageslavery.com) |
 | **ImpactLine MCP** | Legal & Civic | `none` | `https://app.impactline.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
-| **Internets.fun MCP** | Gaming & Creative | room token for summaries | `https://internets.fun/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
+| **Internets.fun MCP** | Gaming & Creative | room token for messages | `https://internets.fun/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 | **NewSatoshi Commons MCP** | Docs & Knowledge | `none` | `https://commons.newsatoshi.org/mcp` | [theguysaccount/newsatoshi-commons](https://github.com/theguysaccount/newsatoshi-commons) |
 | **RealRep MCP** | Legal & Civic | `none` | `https://app.realrep.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 | **TeamMeet MCP** | Communication & Mail | TeamMeet API key | `https://teammeet.ai/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
