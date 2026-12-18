@@ -87,7 +87,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **AI Face Scan Public MCP** | Agent Workflows | `none` | `https://www.aifacescan.org/api/mcp` | [www.aifacescan.org](https://www.aifacescan.org) |
 | **Tellscreen Screen-to-Spec MCP** | Developer Tools | `none` | `https://tellscreen.com/mcp` | [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) |
 | **FaceSearchAI Public MCP** | Agent Workflows | `none` | `https://www.facesearchai.com/api/mcp` | [FlicLabs/facesearchai-apify-mcp](https://github.com/FlicLabs/facesearchai-apify-mcp) |
-| **PeDiagram Architecture & Repo Diagram MCP** | Developer Tools | `none` | `https://pediagram.org/api/mcp` | [theguysaccount/pediagram-mcp](https://github.com/theguysaccount/pediagram-mcp) |
+| **PeDiagram MCP** | Developer Tools | Free syntax and SQL, $5 for 25 AI diagrams | `https://pediagram.org/api/mcp` | [theguysaccount/pediagram-mcp](https://github.com/theguysaccount/pediagram-mcp) |
 | **BodyMaxxing Biometrics & PhenoAge MCP** | Docs & Knowledge | `none` | `https://bodymaxxing.org/api/mcp` | [FlicLabs/bodymaxxing-mcp](https://github.com/FlicLabs/bodymaxxing-mcp) |
 | **Protext OIDC Portable AI Memory MCP** | Cloud & Infrastructure | `none` | `https://protext.org/api/mcp` | [FlicLabs/protext](https://github.com/FlicLabs/protext) |
 | **Droid Open Robotics & Automation MCP** | Agent Workflows | `none` | `https://droid.org/api/mcp` | [droid.org](https://droid.org) |
@@ -135,7 +135,16 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Colabio Engineering Workspace MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **DomainSense MCP** | Web Data & DNS | `none` | `https://domainsense.org/mcp` | [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) |
 | **USPS Physical Mail & Handwritten Letters MCP** | Communication & Physical Mail | `none` (pay-per-piece via Stripe or x402) | `https://mcpmails.com/mcp/physical` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
-| **GiftAnalyzer (Santa as a Service) MCP** | Payments & Commerce | `none` (5 free tools; paid AI via Stripe or x402) | `https://giftanalyzer.com/mcp` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
+| **GiftAnalyzer MCP** | Payments & Commerce | Free previews, paid AI via Stripe or signed Base USDC | `https://giftanalyzer.com/mcp` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
+| **3NDGAM3 MCP** | Docs & Knowledge | `none` | `https://3ndgam3.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
+| **Election.org MCP** | Legal & Civic | `none` | `https://election.org/api/mcp` | [theguysaccount/election-org-public-record](https://github.com/theguysaccount/election-org-public-record) |
+| **EndWageSlavery MCP** | Finance & Venture | `none` | `https://endwageslavery.com/api/mcp` | [Website](https://endwageslavery.com) |
+| **ImpactLine MCP** | Legal & Civic | `none` | `https://app.impactline.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
+| **Internets.fun MCP** | Gaming & Creative | room token for summaries | `https://internets.fun/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
+| **NewSatoshi Commons MCP** | Docs & Knowledge | `none` | `https://commons.newsatoshi.org/mcp` | [theguysaccount/newsatoshi-commons](https://github.com/theguysaccount/newsatoshi-commons) |
+| **RealRep MCP** | Legal & Civic | `none` | `https://app.realrep.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
+| **TeamMeet MCP** | Communication & Mail | TeamMeet API key | `https://teammeet.ai/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
+| **Unredactus MCP** | Legal & Civic | `none` | `https://unredactus.com/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 
 ### Agent Skills & Distribution Tools
 
