@@ -83,7 +83,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Chartable Data Viz & Podcast MCP** | Frontend & Web | `none` | `https://chartable.org/api/mcp` | [FlicLabs/chartable-mcp](https://github.com/FlicLabs/chartable-mcp) |
 | **VentureFellowships Matcher MCP** | Docs & Knowledge | `none` | `https://venturefellowships.com/api/mcp` | [theguysaccount/venturefellowships-mcp](https://github.com/theguysaccount/venturefellowships-mcp) |
 | **Creditable Startup Credits & Investor Routes MCP** | Docs & Knowledge | `none` | `https://creditable.vc/mcp` | [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp) |
-| **MemeStudio Generator MCP** | Frontend & Web | `none` | `https://memestudio.org/api/mcp` | [theguysaccount/memestudio-mcp](https://github.com/theguysaccount/memestudio-mcp) |
+| **MemeStudio MCP** | Frontend & Web | `none` | `https://memestudio.org/api/mcp` | [theguysaccount/memestudio-mcp](https://github.com/theguysaccount/memestudio-mcp) |
 | **AI Face Scan Public MCP** | Agent Workflows | `none` | `https://www.aifacescan.org/api/mcp` | [www.aifacescan.org](https://www.aifacescan.org) |
 | **Tellscreen Screen-to-Spec MCP** | Developer Tools | `none` | `https://tellscreen.com/mcp` | [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) |
 | **FaceSearchAI Public MCP** | Agent Workflows | `none` | `https://www.facesearchai.com/api/mcp` | [FlicLabs/facesearchai-apify-mcp](https://github.com/FlicLabs/facesearchai-apify-mcp) |
