@@ -2108,7 +2108,7 @@
     "kind": "mcp_server",
     "category": "security-auth",
     "tagline": "Hosted Streamable HTTP MCP & x402 Base USDC security audit API (tokens, wallets, URLs, npm/PyPI, MCP, DNS).",
-    "description": "Hosted Streamable HTTP MCP v1.7.0 server (https://api.leanupjs.org/mcp) and HTTP x402 Base Mainnet USDC API (https://api.leanupjs.org/.well-known/x402) providing 8 read-only security audit tools: solana_rug_check (\\.02), evm_hook_check (\\.02), evm_token_check (\\.03), url_safety_check (\\.01), wallet_risk_check (\\.02), package_supply_chain_check (\\.01), mcp_server_check (\\.01), and domain_dns_check (\\.01).",
+    "description": "Hosted Streamable HTTP MCP v1.7.0 server (https://api.leanupjs.org/mcp) and HTTP x402 Base Mainnet USDC API (https://api.leanupjs.org/.well-known/x402) providing 8 read-only security audit tools: solana_rug_check ($0.02), evm_hook_check ($0.02), evm_token_check ($0.03), url_safety_check ($0.01), wallet_risk_check ($0.02), package_supply_chain_check ($0.01), mcp_server_check ($0.01), and domain_dns_check ($0.01).",
     "repo_url": null,
     "website_url": "https://api.leanupjs.org/docs",
     "mcp_endpoint": "https://api.leanupjs.org/mcp",
