@@ -4,14 +4,14 @@
     "name": "MCPMails",
     "kind": "mcp_server",
     "category": "communication",
-    "tagline": "Remote Streamable HTTP MCP server for real physical USPS mail & custom-domain email with x402 Base USDC",
-    "description": "Send real physical USPS mail (4x6/6x9 photo postcards, First-Class & legal letters, Certified Mail with Electronic Return Receipt, MICR checks, bulk CSV, EDDM street drops) and manage custom-domain email fleets over Streamable HTTP MCP with zero-auth quoting/$5 vouchers, Stripe Checkout, or HTTP x402 Base Mainnet USDC.",
+    "tagline": "Get free USPS quotes and proofs, pay to send mail, or manage email with an agent key.",
+    "description": "Get free USPS quotes and proofs, pay to send mail, or manage email with an agent key.",
     "repo_url": "https://github.com/FlicLabs/mcpmails-mcp",
     "website_url": "https://mcpmails.com/physical",
     "mcp_endpoint": "https://mcpmails.com/mcp",
-    "x402_endpoint": "https://mcpmails.com/api/physical/x402/pay",
+    "x402_endpoint": null,
     "install_cmd": "claude mcp add --transport http mcpmails https://mcpmails.com/mcp",
-    "auth_type": "x402",
+    "auth_type": "none",
     "license": "MIT",
     "tags": [
       "mcp",
@@ -19,8 +19,9 @@
       "usps",
       "certified-mail",
       "email",
-      "x402",
-      "streamable-http"
+      "streamable-http",
+      "base-usdc",
+      "stripe"
     ]
   },
   {
@@ -1789,12 +1790,12 @@
     "name": "USPS Physical Mail & Handwritten Letters MCP",
     "kind": "mcp_server",
     "category": "communication",
-    "tagline": "Zero-API-key MCP server & skill for USPS letters ($2.49), Handwritten Letters ($5.99), Certified Mail & postcards.",
-    "description": "Zero-API-key Streamable HTTP MCP server (https://mcpmails.com/mcp/physical) and zero-dependency Node.js stdio CLI (npx -y github:FlicLabs/usps-mail-mcp) exposing 17 physical USPS mail tools plus the usps-physical-mail Agent Skill. Send First-Class letters ($2.49), Handwritten Letters in windowless envelopes with real Forever stamps ($5.99), USPS Certified Mail + Electronic Return Receipt ($12.99), 4x6/6x9/6x11 photo postcards ($1.99), self-mailers, and EDDM carrier-route drops with instant 300 DPI proofs and 1-click Stripe Checkout or HTTP x402 Base Mainnet USDC settlement.",
+    "tagline": "Get free USPS quotes and PDF proofs. Pay with Stripe or USDC on Base to send mail.",
+    "description": "Get free USPS quotes and PDF proofs. Pay with Stripe or USDC on Base to send mail.",
     "repo_url": "https://github.com/FlicLabs/usps-mail-mcp",
     "website_url": "https://mcpmails.com/physical",
     "mcp_endpoint": "https://mcpmails.com/mcp/physical",
-    "x402_endpoint": "https://mcpmails.com/api/physical/x402/pay",
+    "x402_endpoint": null,
     "install_cmd": "claude mcp add --transport http usps-mail https://mcpmails.com/mcp/physical",
     "auth_type": "none",
     "license": "MIT",
@@ -1806,10 +1807,10 @@
       "certified-mail",
       "postcards",
       "eddm",
-      "x402",
       "stripe",
       "agent-skills",
-      "streamable-http"
+      "streamable-http",
+      "base-usdc"
     ]
   },
   {

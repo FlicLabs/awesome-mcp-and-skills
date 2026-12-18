@@ -61,7 +61,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 
 | Project | Category | Auth | Endpoint / Install | Repository |
 | --- | --- | --- | --- | --- |
-| **MCPMails** | Communication & Physical Mail | `x402` / `none` (quotes & $5 vouchers) | `https://mcpmails.com/mcp` | [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) |
+| **MCPMails** | Communication & Physical Mail | Get free USPS quotes and proofs, pay to send mail, or manage email with an agent key. | `https://mcpmails.com/mcp` | [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) |
 | **Model Context Protocol Reference Servers** | Developer Tools | `none` | `npx -y @modelcontextprotocol/server-everything` | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) |
 | **Playwright MCP** | Browser Automation | `none` | `npx -y @playwright/mcp@latest` | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) |
 | **GitHub MCP Server** | Developer Tools | `oauth` | `https://api.githubcopilot.com/mcp/` | [github/github-mcp-server](https://github.com/github/github-mcp-server) |
@@ -134,7 +134,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Workplete AI Workflow Automation MCP** | Agent Workflows | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/workplete/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **Colabio Engineering Workspace MCP** | Developer Tools | `none` | `https://rsio-portfolio-mcp.cuelayer.workers.dev/colabio/mcp` | [FlicLabs/persist-portfolio-mcp](https://github.com/FlicLabs/persist-portfolio-mcp) |
 | **DomainSense MCP** | Web Data & DNS | `none` | `https://domainsense.org/mcp` | [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) |
-| **USPS Physical Mail & Handwritten Letters MCP** | Communication & Physical Mail | `none` (pay-per-piece via Stripe or x402) | `https://mcpmails.com/mcp/physical` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
+| **USPS Physical Mail & Handwritten Letters MCP** | Communication & Physical Mail | Get free USPS quotes and PDF proofs. Pay with Stripe or USDC on Base to send mail. | `https://mcpmails.com/mcp/physical` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
 | **GiftAnalyzer MCP** | Payments & Commerce | Free previews, paid AI via Stripe or signed Base USDC | `https://giftanalyzer.com/mcp` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
 | **3NDGAM3 MCP** | Docs & Knowledge | `none` | `https://3ndgam3.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 | **Election.org MCP** | Legal & Civic | `none` | `https://election.org/api/mcp` | [theguysaccount/election-org-public-record](https://github.com/theguysaccount/election-org-public-record) |
@@ -162,8 +162,6 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | Project | Category | Endpoint / Install | Repository |
 | --- | --- | --- | --- |
 | **HTTP x402 Protocol** | Payments Protocol | `npm install @x402/fetch` | [x402-foundation/x402](https://github.com/x402-foundation/x402) |
-| **MCPMails Physical Mail x402 Router** | Physical USPS Mail | `https://mcpmails.com/api/physical/x402/pay` | [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) |
-| **GiftAnalyzer x402 Gift Curation API** | Payments & Commerce | `https://giftanalyzer.com/api/x402/curate` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
 
 ---
 
