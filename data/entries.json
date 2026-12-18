@@ -2101,5 +2101,29 @@
       "reports",
       "oauth"
     ]
+  },
+  {
+    "slug": "llms-txt-seo-auditor",
+    "name": "AI-Search (/llms.txt, JSON-LD) SEO Auditor & E-Commerce CSV MCP",
+    "kind": "mcp_server",
+    "category": "developer-tools",
+    "tagline": "10-point AI-Search (/llms.txt, JSON-LD) SEO auditor & settlement CSV/XML MCP.",
+    "description": "Zero-auth remote Streamable HTTP MCP server (https://radar-day-gia.radardaygia.workers.dev/mcp, official MCP Registry io.github.thanvantuan/vn-seller-nd117-xml-mcp) and CLI/GitHub Action that runs 10-point Technical SEO & AI-Search (/llms.txt, GPTBot/ClaudeBot robots.txt, Schema JSON-LD, sitemap.xml, SPA Soft-200 detection) audits, plus marketplace settlement CSV fee audits and e-invoice XML summaries.",
+    "repo_url": "https://github.com/thanvantuan/llms-txt-seo-auditor",
+    "website_url": "https://thanvantuan.github.io/cong-cu-chu-shop-2026/ai-seo-llms-txt-auditor.html",
+    "mcp_endpoint": "https://radar-day-gia.radardaygia.workers.dev/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http ai-seo-auditor https://radar-day-gia.radardaygia.workers.dev/mcp",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "seo",
+      "llms-txt",
+      "json-ld",
+      "ecommerce",
+      "developer-tools"
+    ]
   }
 ]
