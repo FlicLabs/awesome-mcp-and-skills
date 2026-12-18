@@ -2035,5 +2035,71 @@
       "public-records",
       "provenance"
     ]
+  },
+  {
+    "slug": "swissmote-jobs",
+    "name": "Swissmote Jobs MCP",
+    "kind": "mcp_server",
+    "category": "data-search",
+    "tagline": "Search open jobs and get public application links.",
+    "description": "Search open jobs and get public application links. Read-only. No access to applicant data or résumés.",
+    "repo_url": "https://github.com/theguysaccount/mcp-catalog",
+    "website_url": "https://swissmote.com",
+    "mcp_endpoint": "https://api.swissmote.com/v2/api/public/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http swissmote-jobs https://api.swissmote.com/v2/api/public/mcp",
+    "auth_type": "none",
+    "license": null,
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "jobs",
+      "careers",
+      "public-links"
+    ]
+  },
+  {
+    "slug": "charitology-research",
+    "name": "Charitology Research MCP",
+    "kind": "mcp_server",
+    "category": "docs-knowledge",
+    "tagline": "Search public charity research and check each record’s sources, review status and usage rights.",
+    "description": "Search public charity research and check each record’s sources, review status and usage rights. Classifications are hypotheses. They don’t rate charities.",
+    "repo_url": "https://github.com/theguysaccount/charitology",
+    "website_url": "https://charitology.org",
+    "mcp_endpoint": "https://os.charitology.org/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http charitology-research https://os.charitology.org/mcp",
+    "auth_type": "none",
+    "license": null,
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "charities",
+      "research",
+      "sources"
+    ]
+  },
+  {
+    "slug": "colabio-analytics",
+    "name": "Colabio Workforce Analytics MCP",
+    "kind": "mcp_server",
+    "category": "productivity",
+    "tagline": "Sign in with OAuth to view workforce reports for organizations you can access.",
+    "description": "Sign in with OAuth to view workforce reports for organizations you can access.",
+    "repo_url": "https://github.com/theguysaccount/mcp-catalog",
+    "website_url": "https://colabio.org",
+    "mcp_endpoint": "https://api.colabio.org/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http colabio-analytics https://api.colabio.org/mcp",
+    "auth_type": "oauth",
+    "license": null,
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "workforce",
+      "reports",
+      "oauth"
+    ]
   }
 ]

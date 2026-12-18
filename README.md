@@ -145,6 +145,9 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **RealRep MCP** | Legal & Civic | `none` | `https://app.realrep.org/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 | **TeamMeet MCP** | Communication & Mail | TeamMeet API key | `https://teammeet.ai/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
 | **Unredactus MCP** | Legal & Civic | `none` | `https://unredactus.com/api/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog) |
+| **Swissmote Jobs MCP** | Data & Search | `none` | `https://api.swissmote.com/v2/api/public/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog/tree/main/servers/swissmote) |
+| **Charitology Research MCP** | Docs & Knowledge | `none` | `https://os.charitology.org/mcp` | [theguysaccount/charitology](https://github.com/theguysaccount/charitology/tree/main/services/charity-os) |
+| **Colabio Workforce Analytics MCP** | Productivity | OAuth | `https://api.colabio.org/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog/tree/main/servers/colabio) |
 
 ### Agent Skills & Distribution Tools
 
