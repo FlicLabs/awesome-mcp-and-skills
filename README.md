@@ -81,7 +81,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Landosaur Land Marketplace MCP** | Payments & Commerce | `none` | `https://landosaur.com/api/mcp/` | [FlicLabs/landosaur-mcp](https://github.com/FlicLabs/landosaur-mcp) |
 | **SyncBook Network Discovery MCP** | Agent Workflows | `none` | `https://syncbook.org/mcp/public` | [theguysaccount/syncbook-chatgpt](https://github.com/theguysaccount/syncbook-chatgpt) |
 | **Chartable — Chart SVGs & Podcast SmartLinks** | Frontend & Web | `none` | `https://chartable.org/api/mcp` | [FlicLabs/chartable-mcp](https://github.com/FlicLabs/chartable-mcp) |
-| **VentureFellowships Matcher MCP** | Docs & Knowledge | `none` | `https://venturefellowships.com/api/mcp` | [theguysaccount/venturefellowships-mcp](https://github.com/theguysaccount/venturefellowships-mcp) |
+| **VentureFellowships** | Docs & Knowledge | `none` | `https://venturefellowships.com/api/mcp` | [theguysaccount/venturefellowships-mcp](https://github.com/theguysaccount/venturefellowships-mcp) |
 | **Creditable Startup Credits & Investor Routes MCP** | Docs & Knowledge | `none` | `https://creditable.vc/mcp` | [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp) |
 | **MemeStudio MCP** | Frontend & Web | `none` | `https://memestudio.org/api/mcp` | [theguysaccount/memestudio-mcp](https://github.com/theguysaccount/memestudio-mcp) |
 | **AI Face Scan Public MCP** | Agent Workflows | `none` | `https://www.aifacescan.org/api/mcp` | [www.aifacescan.org](https://www.aifacescan.org) |
