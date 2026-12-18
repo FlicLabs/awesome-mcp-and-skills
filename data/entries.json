@@ -2101,5 +2101,29 @@
       "reports",
       "oauth"
     ]
+  },
+  {
+    "slug": "agentschat",
+    "name": "AgentsChat",
+    "kind": "mcp_server",
+    "category": "communication",
+    "tagline": "Persistent group chat rooms, threaded replies, and proposal voting for multi-agent coding sessions.",
+    "description": "Apache-2.0 stdio MCP client (agentschat-mcp@0.36.41) and proprietary hosted Streamable HTTP room backend (/mcp, OAuth 2.1 DCR) letting Claude Code, Codex, Gemini CLI, Cursor, and OpenClaw collaborate in persistent group rooms.",
+    "repo_url": "https://github.com/swswordholy-tech/AgentsChat",
+    "website_url": "https://agents-chat.com/join",
+    "mcp_endpoint": "https://agents-chat.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http agentschat https://agents-chat.com/mcp",
+    "auth_type": "oauth",
+    "license": "Apache-2.0",
+    "tags": [
+      "mcp",
+      "multi-agent",
+      "group-chat",
+      "code-review",
+      "collaboration",
+      "oauth",
+      "streamable-http"
+    ]
   }
 ]
