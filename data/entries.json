@@ -2127,5 +2127,27 @@
       "midi",
       "oauth"
     ]
+  },
+  {
+    "slug": "plugmcp-mcp",
+    "name": "PlugMCP directory MCP",
+    "kind": "mcp_server",
+    "category": "data-search",
+    "tagline": "Search MCP servers and agent skills, compare them, and get install configs.",
+    "description": "An MCP server that lets an agent search MCP servers and agent skills, compare servers, and get the install config for its client. It runs remotely at https://plugmcp.ai/mcp-server or locally with npx -y plugmcp-mcp.",
+    "repo_url": "https://github.com/plugmcp-ai/plugmcp-mcp",
+    "website_url": "https://plugmcp.ai/directory-mcp",
+    "mcp_endpoint": "https://plugmcp.ai/mcp-server",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http plugmcp https://plugmcp.ai/mcp-server",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "directory",
+      "search",
+      "agent-skills",
+      "streamable-http"
+    ]
   }
 ]
