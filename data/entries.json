@@ -2127,5 +2127,28 @@
       "midi",
       "oauth"
     ]
+  },
+  {
+    "slug": "linkedcamp-mcp",
+    "name": "LinkedCamp MCP",
+    "kind": "mcp_server",
+    "category": "productivity",
+    "tagline": "Hosted MCP server for LinkedCamp LinkedIn and email outreach automation.",
+    "description": "Hosted Streamable HTTP MCP server for LinkedCamp LinkedIn and email outreach: campaigns, lead lists, sequences, unified inbox and analytics. 133 tools. Endpoint https://mcp.linkedcamp.com/mcp, OAuth 2.1 + PKCE or API key. Paid plans from $79/month; MCP access requires Pro or Agency.",
+    "repo_url": "https://github.com/LinkedCamp/linkedcamp-mcp",
+    "website_url": "https://www.linkedcamp.com/mcp",
+    "mcp_endpoint": "https://mcp.linkedcamp.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp",
+    "auth_type": "oauth",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "linkedin",
+      "outreach",
+      "sales",
+      "streamable-http",
+      "oauth"
+    ]
   }
 ]
