@@ -148,6 +148,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Swissmote Jobs MCP** | Data & Search | `none` | `https://api.swissmote.com/v2/api/public/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog/tree/main/servers/swissmote) |
 | **Charitology Research MCP** | Docs & Knowledge | `none` | `https://os.charitology.org/mcp` | [theguysaccount/charitology](https://github.com/theguysaccount/charitology/tree/main/services/charity-os) |
 | **Colabio Workforce Analytics MCP** | Productivity | OAuth | `https://api.colabio.org/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog/tree/main/servers/colabio) |
+| [AxiVault Security & x402 DeFi MCP](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) | `security` | `none` | Zero-dependency EVM/MCP security auditors, OSV+EPSS gate & 22 `$0.05` Base USDC x402 feeds | `uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-mcp-toolkit` |
 
 ### Agent Skills & Distribution Tools
 
