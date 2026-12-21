@@ -264,6 +264,26 @@
     ]
   },
   {
+    "slug": "seedream-image",
+    "name": "Seedream Image",
+    "kind": "agent_skill",
+    "category": "agent-workflows",
+    "tagline": "Edit reference images, request transparent backgrounds and decompose images into layers.",
+    "description": "The Seedream skill explains model selection for image edits, transparent PNG output and layer decomposition. It sends prompts and selected reference URLs to the paid Ace Data Cloud API and documents asynchronous task recovery.",
+    "repo_url": "https://github.com/AceDataCloud/Skills",
+    "website_url": "https://github.com/AceDataCloud/Skills/blob/main/skills/seedream-image/SKILL.md",
+    "mcp_endpoint": null,
+    "x402_endpoint": null,
+    "install_cmd": "npx skills add acedatacloud/skills --skill seedream-image",
+    "auth_type": "api_key",
+    "license": "Apache-2.0",
+    "tags": [
+      "agent-skills",
+      "image-editing",
+      "seedream"
+    ]
+  },
+  {
     "slug": "anthropics-skills",
     "name": "Anthropic Official Agent Skills",
     "kind": "agent_skill",
