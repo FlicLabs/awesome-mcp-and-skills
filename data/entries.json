@@ -2127,5 +2127,27 @@
       "midi",
       "oauth"
     ]
+  },
+  {
+    "slug": "pathmint",
+    "name": "Pathmint",
+    "kind": "mcp_server",
+    "category": "payments",
+    "tagline": "Checks an x402 seller before an AI agent pays: live or dead ping, listing check, seller payments, seller vet.",
+    "description": "Remote Streamable HTTP MCP server and x402 HTTP API for before-you-pay checks on x402 endpoints: live vs ghost ping, listing check against the live 402 price, seller payment history, a Messari gate, and a seller-vet bundle that returns TRUSTED, CAUTION or FAIL. Connecting needs no key or account; paid calls are charged per call in USDC on Base through x402.",
+    "repo_url": "https://github.com/konstantinbozukov/edge-signals-kits",
+    "website_url": "https://pathmint.edge.report",
+    "mcp_endpoint": "https://pathmint.edge.report/mcp",
+    "x402_endpoint": "https://pathmint.edge.report/v1/ping",
+    "install_cmd": "claude mcp add --transport http pathmint https://pathmint.edge.report/mcp",
+    "auth_type": "x402",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "x402",
+      "seller-check",
+      "payments"
+    ]
   }
 ]
