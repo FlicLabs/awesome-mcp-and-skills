@@ -2127,5 +2127,28 @@
       "midi",
       "oauth"
     ]
+  },
+  {
+    "slug": "edge-signals",
+    "name": "Edge Signals",
+    "kind": "mcp_server",
+    "category": "payments",
+    "tagline": "Live EVM gas, token risk and graded token verdicts, wallet data, prices and market signals for AI agents.",
+    "description": "Remote Streamable HTTP MCP server and x402 HTTP API. Tools cover live EVM gas (single and multi-chain), token risk, graded token verdicts, wallet and ERC-20 balances, token prices and price history, a crypto news brief, Polymarket odds, DeFi funding signals and a trade preflight bundle. Connecting needs no key or account; paid calls are charged per call in USDC on Base through x402, and free preview tools are listed in tools/list.",
+    "repo_url": "https://github.com/konstantinbozukov/edge-signals-kits",
+    "website_url": "https://signals.edge.report",
+    "mcp_endpoint": "https://signals.edge.report/mcp",
+    "x402_endpoint": "https://signals.edge.report/v1/gas",
+    "install_cmd": "claude mcp add --transport http edge-signals https://signals.edge.report/mcp",
+    "auth_type": "x402",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "x402",
+      "crypto",
+      "gas",
+      "token-risk"
+    ]
   }
 ]
