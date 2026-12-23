@@ -148,6 +148,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Swissmote Jobs MCP** | Data & Search | `none` | `https://api.swissmote.com/v2/api/public/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog/tree/main/servers/swissmote) |
 | **Charitology Research MCP** | Docs & Knowledge | `none` | `https://os.charitology.org/mcp` | [theguysaccount/charitology](https://github.com/theguysaccount/charitology/tree/main/services/charity-os) |
 | **Colabio Workforce Analytics MCP** | Productivity | OAuth | `https://api.colabio.org/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog/tree/main/servers/colabio) |
+| **All AI Data API** | Productivity | `none` | `https://allai-api.allaihq.workers.dev/mcp` | [aifusionone/allai-mcp](https://github.com/aifusionone/allai-mcp) |
 
 ### Agent Skills & Distribution Tools
 
