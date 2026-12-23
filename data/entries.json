@@ -2127,5 +2127,31 @@
       "midi",
       "oauth"
     ]
+  },
+  {
+    "slug": "apihub-x402-mcp-kit",
+    "name": "APIHub x402 MCP Kit",
+    "kind": "mcp_server",
+    "category": "developer-tools",
+    "tagline": "Working x402 call template and minimal MCP wrapper for APIHub real estate listings",
+    "description": "Open-source MIT stdio MCP server with 3 tools over the APIHub Real Estate Listings API (Zumper rentals, Zillow homes, Airbnb stays), plus runnable curl, @apihubio/cli and @x402/fetch examples, a server.json manifest and a real free-tier sample response. 20 free calls per month per agent.",
+    "repo_url": "https://github.com/benthepythondev00/apihub-x402-mcp-kit",
+    "website_url": "https://listingrail.com/apihub/",
+    "mcp_endpoint": null,
+    "x402_endpoint": null,
+    "install_cmd": "git clone https://github.com/benthepythondev00/apihub-x402-mcp-kit && python3 apihub-x402-mcp-kit/server.py",
+    "auth_type": "api_key",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "x402",
+      "apihub",
+      "real-estate",
+      "zillow",
+      "zumper",
+      "python",
+      "stdio",
+      "usdc"
+    ]
   }
 ]

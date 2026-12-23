@@ -149,6 +149,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Charitology Research MCP** | Docs & Knowledge | `none` | `https://os.charitology.org/mcp` | [theguysaccount/charitology](https://github.com/theguysaccount/charitology/tree/main/services/charity-os) |
 | **Colabio Workforce Analytics MCP** | Productivity | OAuth | `https://api.colabio.org/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog/tree/main/servers/colabio) |
 
+| **APIHub x402 MCP Kit** | Developer Tools | `api_key` | `git clone https://github.com/benthepythondev00/apihub-x402-mcp-kit && python3 apihub-x402-mcp-kit/server.py` | [benthepythondev00/apihub-x402-mcp-kit](https://github.com/benthepythondev00/apihub-x402-mcp-kit) |
 ### Agent Skills & Distribution Tools
 
 | Project | Category | Install Command | Repository |
