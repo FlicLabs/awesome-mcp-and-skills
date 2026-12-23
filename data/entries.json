@@ -2127,5 +2127,27 @@
       "midi",
       "oauth"
     ]
+  },
+  {
+    "slug": "all-ai-forms",
+    "name": "ALL AI FORMS",
+    "kind": "mcp_server",
+    "category": "legal-civic",
+    "tagline": "Hosted remote MCP server and free read-only catalog API for 7,727 blank U.S. forms, templates and guides.",
+    "description": "ALL AI FORMS is a remote MCP server (https://allaiforms.com/mcp) and free read-only catalog API for searching 7,727 blank U.S. government and court forms, contract templates and guides, with official source links.",
+    "repo_url": null,
+    "website_url": "https://allaiforms.com",
+    "mcp_endpoint": "https://allaiforms.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http all-ai-forms https://allaiforms.com/mcp",
+    "auth_type": "none",
+    "license": null,
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "forms",
+      "templates",
+      "legal"
+    ]
   }
 ]
