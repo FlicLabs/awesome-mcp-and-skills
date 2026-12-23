@@ -2127,5 +2127,27 @@
       "midi",
       "oauth"
     ]
+  },
+  {
+    "slug": "ai-fusion-one",
+    "name": "AI Fusion One",
+    "kind": "mcp_server",
+    "category": "data-search",
+    "tagline": "Hosted remote MCP server and API with 366 live pay-per-call services for company, product and supplier lookups.",
+    "description": "AI Fusion One is a hosted remote Streamable HTTP MCP server (https://theaiworldnetwork.com/mcp, 31 core tools) and API with 366 live pay-per-call services for source-attributed company and product lookups, supplier verification, and public-data checks, with 3 free trial calls a day.",
+    "repo_url": "https://github.com/aifusionone/aifusionone-mcp",
+    "website_url": "https://theaiworldnetwork.com",
+    "mcp_endpoint": "https://theaiworldnetwork.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http ai-fusion-one https://theaiworldnetwork.com/mcp",
+    "auth_type": "none",
+    "license": null,
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "search",
+      "company-data",
+      "x402"
+    ]
   }
 ]
