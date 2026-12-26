@@ -2697,5 +2697,26 @@
       "market-data",
       "open-data"
     ]
+  },
+  {
+    "slug": "firstsales",
+    "name": "FirstSales",
+    "kind": "mcp_server",
+    "category": "communication",
+    "tagline": "Email validation, domain DNS and DKIM lookup, and spam scoring for cold email. No API key.",
+    "description": "Public remote MCP server (Streamable HTTP, no API key) with 12 read-only tools: validate email addresses, look up domain DNS, DKIM and age, and score subject lines and email copy for spam. FirstSales itself is a paid AI SDR for cold email.",
+    "repo_url": null,
+    "website_url": "https://firstsales.io",
+    "mcp_endpoint": "https://firstsales.io/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http firstsales https://firstsales.io/mcp",
+    "auth_type": "none",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "email",
+      "deliverability"
+    ]
   }
 ]

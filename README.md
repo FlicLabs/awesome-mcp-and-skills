@@ -173,6 +173,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **APIHub x402 MCP Kit** | Developer Tools | `api_key` | `git clone https://github.com/benthepythondev00/apihub-x402-mcp-kit && python3 apihub-x402-mcp-kit/server.py` | [benthepythondev00/apihub-x402-mcp-kit](https://github.com/benthepythondev00/apihub-x402-mcp-kit) |
 | **MartLLM** | Media & Audio | `api_key` | `https://api.martllm.com/mcp` | [AL-Global-Org/martllm-mcp-local](https://github.com/AL-Global-Org/martllm-mcp-local) |
 | **AI K-Stock Data (aikstockdata)** | Finance & Venture | `none` | `https://mcp.aikstockdata.com/mcp` | [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata) |
+| **FirstSales** | Communication | `none` | `https://firstsales.io/mcp` | [firstsales.io](https://firstsales.io) |
 
 ### Agent Skills & Distribution Tools
 
