@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Want an **instant live listing page + embeddable README SVG badge + agent feed indexing** right now?
+        Want a **free owner-verified listing page + embeddable website footer / README SVG badge + agent feed & `/mcp/directory` indexing** right now?
         Submit online at **[https://mcpmails.com/directory/submit](https://mcpmails.com/directory/submit)** (free, 1-click GitHub Auto-Fill) — or fill out this form to be added to `data/entries.json` and `README.md`.
 
   - type: input

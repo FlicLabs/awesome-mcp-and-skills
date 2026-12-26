@@ -102,11 +102,12 @@ Fix repository and domain discovery manifests **first** so automated registries,
 
 Canonical registries trigger automatic downstream indexing across 6+ secondary directories (`AgentAtlas`, `L'Atlas`, `L'Agora`, `PublicMCPs`, `FewServers`, `LobeHub`, `402 Index`, `AgentCash`):
 
-1. **MCPMails Open MCP & Skills Ledger (Instant Live Listing + README SVG Badge + Agent Feeds):**
+1. **MCPMails Open MCP & Skills Ledger (Owner-Verified Dofollow Listing + Website Footer/README Badge + Zero-Auth MCP):**
    - Web form (with 1-click GitHub Auto-Fill): `https://mcpmails.com/directory/submit`
    - Direct API: `POST https://mcpmails.com/api/directory/submit` (or `preflight_audit.py --submit-mcpmails-directory`)
+   - Zero-auth MCP server: `https://mcpmails.com/mcp/directory` (`directory_search`, `directory_submit`, `directory_verify_badge`)
    - Open-source GitHub mirror PR: `https://github.com/FlicLabs/awesome-mcp-and-skills` (`data/entries.json` + `README.md`)
-   - Gives you a dedicated SEO page (`/directory/<slug>`), embeddable SVG badge (`/directory/badge/<slug>.svg`), and automatic inclusion in `/directory/feed.json` and `/directory/llms.txt`.
+   - Gives you a listing page (`/directory/<slug>`) and embeddable badges (HTML/React JSX footer badge or README badge) right away. Confirm ownership via badge or invisible `<meta name="mcpmails-verify">` tag (ask your user first!) to go live across `/directory`, `/directory/feed.json`, `/directory/llms.txt`, and `/mcp/directory` with a clean editorial dofollow link.
 2. **Official MCP Registry:** Publish `server.json` via `mcp-publisher` (`registry.modelcontextprotocol.io`).
 3. **Glama Servers & Connectors:** Submit repo on `https://glama.ai/mcp/servers` and claim ownership via GitHub OAuth (with `glama.json` + `v1.x` release live).
 4. **`skills.sh` Auto-Indexing:** Run `npx -y skills add OWNER/REPO --list` to verify skill discovery and trigger indexing.

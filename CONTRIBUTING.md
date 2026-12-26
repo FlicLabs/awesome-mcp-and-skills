@@ -4,13 +4,12 @@ Thank you for contributing to the open community ledger! You can list any genuin
 
 ---
 
-## Option 1 (Fastest — Instant Live Listing + README SVG Badge): Web / API Submit
+## Option 1 (Fastest): Web, API, or MCP Submit
 
-Submit online at **[https://mcpmails.com/directory/submit](https://mcpmails.com/directory/submit)** (supports 1-click GitHub Auto-Fill) or via `POST https://mcpmails.com/api/directory/submit`:
+Submit online at **[https://mcpmails.com/directory/submit](https://mcpmails.com/directory/submit)** (supports 1-click GitHub Auto-Fill), via `POST https://mcpmails.com/api/directory/submit`, or via the zero-auth MCP server at `https://mcpmails.com/mcp/directory`:
 
-- Instant live SEO listing page at `https://mcpmails.com/directory/<slug>`
-- Copy-paste embeddable SVG badge at `https://mcpmails.com/directory/badge/<slug>.svg`
-- Immediate indexing in machine-readable `https://mcpmails.com/directory/feed.json` and `https://mcpmails.com/directory/llms.txt`
+- Listing page at `https://mcpmails.com/directory/<slug>` right away; goes live across `/directory`, `/directory/feed.json`, `/directory/llms.txt`, and `/mcp/directory` with a clean editorial dofollow link once you confirm ownership via website footer badge (HTML / React JSX / Compact), README badge, or invisible `<meta>` tag
+- Copy-paste embeddable SVG badges at `https://mcpmails.com/directory/badge/<slug>.svg` (`?style=footer`, `?style=footer-light`, `?style=footer-compact`)
 - Optional free **$5 MCPMails physical mail agent credit** sent to your builder email
 
 Or submit from the terminal using the bundled skill CLI:

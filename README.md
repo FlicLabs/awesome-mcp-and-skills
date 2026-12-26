@@ -8,8 +8,9 @@
 An **open-source, machine-readable community ledger** of verified **Model Context Protocol (MCP) servers**, **Agent Skills (`SKILL.md`)**, **Claude / Codex / Cursor / OpenClaw plugins**, and **HTTP x402 agentic APIs** — paired with **`mcp-ledger-blitz`**, a reusable Agent Skill + Python CLI that helps builders audit multi-client discovery manifests and distribute their own MCP server or skill across **158 audited GitHub ledgers** and **55 open-web directories** with zero duplicates and `$0` spend.
 
 - **Live Searchable Web Ledger:** [https://mcpmails.com/directory](https://mcpmails.com/directory)
-- **Instant Free Submission (+ SVG Badge):** [https://mcpmails.com/directory/submit](https://mcpmails.com/directory/submit)
-- **Agent-Readable Feeds:** [`/directory/feed.json`](https://mcpmails.com/directory/feed.json) · [`/directory/llms.txt`](https://mcpmails.com/directory/llms.txt) · [`data/entries.json`](data/entries.json)
+- **Free Submission (+ Website Footer & README SVG Badges):** [https://mcpmails.com/directory/submit](https://mcpmails.com/directory/submit)
+- **Zero-Auth Directory MCP Endpoint:** `https://mcpmails.com/mcp/directory` ([`server.json`](https://mcpmails.com/directory/server.json))
+- **Agent-Readable Feeds:** [`/directory/feed.json`](https://mcpmails.com/directory/feed.json) · [`/directory/verified.json`](https://mcpmails.com/directory/verified.json) · [`/directory/llms.txt`](https://mcpmails.com/directory/llms.txt) · [`data/entries.json`](data/entries.json)
 
 ---
 
@@ -17,9 +18,9 @@ An **open-source, machine-readable community ledger** of verified **Model Contex
 
 Every builder can list their project two ways:
 
-1. **Instant Online / API Submission (Recommended — live in 10 seconds):**
-   - Submit via [https://mcpmails.com/directory/submit](https://mcpmails.com/directory/submit) (1-click GitHub Auto-Fill) or `POST https://mcpmails.com/api/directory/submit`.
-   - You immediately receive a dedicated listing page (`/directory/<slug>`), an embeddable README SVG badge (`/directory/badge/<slug>.svg`), automatic inclusion in `/directory/feed.json` and `/directory/llms.txt`, and an optional free **$5 MCPMails physical mail agent credit**.
+1. **Online, API, or MCP Submission (Recommended — free, owner-verified dofollow):**
+   - Submit via [https://mcpmails.com/directory/submit](https://mcpmails.com/directory/submit) (1-click GitHub Auto-Fill), `POST https://mcpmails.com/api/directory/submit`, or the zero-auth MCP server at `https://mcpmails.com/mcp/directory` (`directory_submit`).
+   - You get your listing page (`/directory/<slug>`) and embeddable SVG badges (Website Footer HTML / React JSX / Compact / README Markdown) right away. Confirm ownership with a footer badge, README badge, or invisible `<meta name="mcpmails-verify">` tag to publish live across `/directory`, `/directory/feed.json`, `/directory/llms.txt`, and `/mcp/directory` with a clean editorial dofollow link.
 2. **Open-Source GitHub PR or Issue:**
    - Add your entry to [`data/entries.json`](data/entries.json) + `README.md` (see [CONTRIBUTING.md](CONTRIBUTING.md)), or open a [Submission Issue](https://github.com/FlicLabs/awesome-mcp-and-skills/issues/new?template=submit-entry.yml).
 
@@ -151,6 +152,28 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Charitology Research MCP** | Docs & Knowledge | `none` | `https://os.charitology.org/mcp` | [theguysaccount/charitology](https://github.com/theguysaccount/charitology/tree/main/services/charity-os) |
 | **Colabio Workforce Analytics MCP** | Productivity | OAuth | `https://api.colabio.org/mcp` | [theguysaccount/mcp-catalog](https://github.com/theguysaccount/mcp-catalog/tree/main/servers/colabio) |
 
+| **MCPMails Open Directory MCP** | Data & Search | `none` | `https://mcpmails.com/mcp/directory` | [FlicLabs/awesome-mcp-and-skills](https://github.com/FlicLabs/awesome-mcp-and-skills) |
+| **AutoCat Scan** | Developer Tools | `none` | `npx -y github:ij8055563-wq/Autocat-mec` | [ij8055563-wq/Autocat-mec](https://github.com/ij8055563-wq/Autocat-mec) |
+| **AgentsChat** | Communication | `oauth` | `https://agents-chat.com/mcp` | [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) |
+| **[Aident Loadout](https://aident.ai)** | Developer Tools / Integrations | `oauth` | `https://loadout.aident.ai/mcp` | [Aident-AI/aident-skill](https://github.com/Aident-AI/aident-skill) |
+| **Health Vietnam Clinical & Nutrition MCP** | Data & Search | `none` | `https://healthvietnam.com/mcp` | [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) |
+| **Sipiteno agent pre-checks (x402)** | Payments & Commerce | `x402` | `https://sipiteno.com/mcp` | [Sipi-bot/sipiteno-mcp](https://github.com/Sipi-bot/sipiteno-mcp) |
+| **SoftOS** | Docs & Knowledge | `none` | `curl -fsSL https://softos.org/install.sh \| sh && softos mcp serve` | [theguysaccount/softos](https://github.com/theguysaccount/softos) |
+| **AI-Search (/llms.txt, JSON-LD) SEO Auditor & E-Commerce CSV MCP** | Developer Tools | `none` | `https://radar-day-gia.radardaygia.workers.dev/mcp` | [thanvantuan/llms-txt-seo-auditor](https://github.com/thanvantuan/llms-txt-seo-auditor) |
+| **Scavenger Security Labs** | Security & Auth | `x402` (Base USDC, $0.01-$0.03/call) | `https://api.leanupjs.org/mcp` | [api.leanupjs.org/docs](https://api.leanupjs.org/docs) |
+| **PlugMCP directory MCP** | Data & Search | `none` | `https://plugmcp.ai/mcp-server` | [plugmcp-ai/plugmcp-mcp](https://github.com/plugmcp-ai/plugmcp-mcp) |
+| **TxGuard** | Security & Auth | `none` | `https://txguard.aiutino-sfida.workers.dev/mcp` | [idioma/txguard](https://github.com/idioma/txguard) |
+| **LinkedCamp MCP** | Productivity | `oauth` | `https://mcp.linkedcamp.com/mcp` | [LinkedCamp/linkedcamp-mcp](https://github.com/LinkedCamp/linkedcamp-mcp) |
+| **AxiVault Security & x402 DeFi MCP** | Security & Auth | `none` | `uvx --from git+https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit axivault-mcp` | [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) |
+| **Edge Signals** | Payments & Commerce | `x402` | `https://signals.edge.report/mcp` | [konstantinbozukov/edge-signals-kits](https://github.com/konstantinbozukov/edge-signals-kits) |
+| **Pathmint** | Payments & Commerce | `x402` | `https://pathmint.edge.report/mcp` | [konstantinbozukov/edge-signals-kits](https://github.com/konstantinbozukov/edge-signals-kits) |
+| **AI Fusion One** | Data & Search | `none` | `https://theaiworldnetwork.com/mcp` | [aifusionone/aifusionone-mcp](https://github.com/aifusionone/aifusionone-mcp) |
+| **All AI Data API** | Productivity | `none` | `https://allai-api.allaihq.workers.dev/mcp` | [aifusionone/allai-mcp](https://github.com/aifusionone/allai-mcp) |
+| **ALL AI FORMS** | Legal & Civic | `none` | `https://allaiforms.com/mcp` | [allaiforms.com](https://allaiforms.com) |
+| **APIHub x402 MCP Kit** | Developer Tools | `api_key` | `git clone https://github.com/benthepythondev00/apihub-x402-mcp-kit && python3 apihub-x402-mcp-kit/server.py` | [benthepythondev00/apihub-x402-mcp-kit](https://github.com/benthepythondev00/apihub-x402-mcp-kit) |
+| **MartLLM** | Media & Audio | `api_key` | `https://api.martllm.com/mcp` | [AL-Global-Org/martllm-mcp-local](https://github.com/AL-Global-Org/martllm-mcp-local) |
+| **AI K-Stock Data (aikstockdata)** | Finance & Venture | `none` | `https://mcp.aikstockdata.com/mcp` | [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata) |
+
 ### Agent Skills & Distribution Tools
 
 | Project | Category | Install Command | Repository |
@@ -162,11 +185,16 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **USPS Physical Mail Skill** | Communication & Physical Mail | `npx skills add FlicLabs/usps-mail-mcp` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
 | **GiftAnalyzer Gift Finder Skill** | Payments & Commerce | `npx skills add theguysaccount/giftanalyzer-mcp` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
 
+| **[Lead Scorer Outreach](https://lead-scorer.com/plugin)** | B2B Marketing & Sales | `/plugin marketplace add nymphar-ai/lead-scorer-plugin` then `/plugin install lead-scorer-outreach@lead-scorer` | [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) |
+| **Seedream Image** | Agent Skills | `npx skills add acedatacloud/skills --skill seedream-image` | [AceDataCloud/Skills](https://github.com/AceDataCloud/Skills/tree/main/skills/seedream-image) |
+
 ### HTTP x402 & Agentic Commerce
 
 | Project | Category | Endpoint / Install | Repository |
 | --- | --- | --- | --- |
 | **HTTP x402 Protocol** | Payments Protocol | `npm install @x402/fetch` | [x402-foundation/x402](https://github.com/x402-foundation/x402) |
+
+| **Scavenger Security Labs (8 Audit Endpoints)** | Security & Audits | `https://api.leanupjs.org/.well-known/x402` | [api.leanupjs.org/docs](https://api.leanupjs.org/docs) |
 
 ---
 

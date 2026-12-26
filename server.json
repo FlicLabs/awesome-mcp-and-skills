@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mcpmails/open-mcp-directory",
+  "title": "MCPMails Open MCP & Agent Skills Directory (Zero-Auth)",
+  "description": "Search 470+ MCP servers, Agent Skills & x402 APIs, submit listings free, and verify badges.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mcpmails.com/directory",
+  "icons": [
+    {
+      "src": "https://mcpmails.com/logo-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://mcpmails.com/share/home.png",
+      "mimeType": "image/png",
+      "sizes": ["1200x630"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/FlicLabs/awesome-mcp-and-skills",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcpmails.com/mcp/directory"
+    }
+  ]
+}
