@@ -2697,5 +2697,27 @@
       "market-data",
       "open-data"
     ]
+  },
+  {
+    "slug": "60db",
+    "name": "60db",
+    "kind": "mcp_server",
+    "category": "media",
+    "tagline": "Text to speech, speech to text, voice cloning, meetings, music and phone calls over MCP.",
+    "description": "Remote Streamable HTTP MCP server with OAuth for the 60db voice AI platform: text to speech, speech to text, voices, meetings, music, phone calls and call analysis. Freemium with 3,000 free credits a month.",
+    "repo_url": "https://github.com/60db-ai/mcp",
+    "website_url": "https://60db.ai",
+    "mcp_endpoint": "https://mcp.60db.ai/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http 60db https://mcp.60db.ai/mcp",
+    "auth_type": "oauth",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "voice",
+      "speech",
+      "audio"
+    ]
   }
 ]
