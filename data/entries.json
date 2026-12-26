@@ -2158,5 +2158,30 @@
       "guitar",
       "mcp"
     ]
+  },
+  {
+    "slug": "martllm",
+    "name": "MartLLM",
+    "kind": "mcp_server",
+    "category": "media",
+    "tagline": "Image, video, speech and music APIs from one key, with the cost quoted before a job runs.",
+    "description": "Remote Streamable HTTP MCP server (63 tools) for generating images, video, speech and music through one prepaid API key. quote returns a job's cost and max_cost makes the call refuse if the total would go over it; keyless get_model, list_models and quote are served on /mcp/public.",
+    "repo_url": "https://github.com/AL-Global-Org/martllm-mcp-local",
+    "website_url": "https://martllm.com",
+    "mcp_endpoint": "https://api.martllm.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http martllm https://api.martllm.com/mcp --header \"Authorization: Bearer <key>\"",
+    "auth_type": "api_key",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "media",
+      "image",
+      "video",
+      "speech",
+      "music",
+      "cost-control"
+    ]
   }
 ]
