@@ -2158,5 +2158,30 @@
       "guitar",
       "mcp"
     ]
+  },
+  {
+    "slug": "aikstockdata",
+    "name": "AI K-Stock Data (aikstockdata)",
+    "kind": "mcp_server",
+    "category": "finance-venture",
+    "tagline": "Keyless Korean stock MCP: settled T+1 closes, DART filing receipt times and earnings.",
+    "description": "Hosted read-only remote MCP server (Streamable HTTP, no auth, no API key) with 12 tools for KOSPI, KOSDAQ and KONEX stocks: settled T+1 closing prices and market caps, DART filings with receipt time (HH:MM KST) and session, quarterly and provisional earnings, and market-adjusted +1/+5 trading-day price paths after filings. Code MIT; data free for non-commercial use with attribution.",
+    "repo_url": "https://github.com/na77tech-creator/aikstockdata",
+    "website_url": "https://aikstockdata.com/en/mcp",
+    "mcp_endpoint": "https://mcp.aikstockdata.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http aikstockdata https://mcp.aikstockdata.com/mcp",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "finance",
+      "stocks",
+      "korea",
+      "dart",
+      "market-data",
+      "open-data"
+    ]
   }
 ]
