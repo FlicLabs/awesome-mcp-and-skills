@@ -172,6 +172,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **ALL AI FORMS** | Legal & Civic | `none` | `https://allaiforms.com/mcp` | [allaiforms.com](https://allaiforms.com) |
 | **APIHub x402 MCP Kit** | Developer Tools | `api_key` | `git clone https://github.com/benthepythondev00/apihub-x402-mcp-kit && python3 apihub-x402-mcp-kit/server.py` | [benthepythondev00/apihub-x402-mcp-kit](https://github.com/benthepythondev00/apihub-x402-mcp-kit) |
 | **MartLLM** | Media & Audio | `api_key` | `https://api.martllm.com/mcp` | [AL-Global-Org/martllm-mcp-local](https://github.com/AL-Global-Org/martllm-mcp-local) |
+| **Overchat** | Media | `oauth` | `https://api.overchat.ai/mcp` | [overchat.ai/mcp](https://overchat.ai/mcp) |
 | **AI K-Stock Data (aikstockdata)** | Finance & Venture | `none` | `https://mcp.aikstockdata.com/mcp` | [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata) |
 
 ### Agent Skills & Distribution Tools

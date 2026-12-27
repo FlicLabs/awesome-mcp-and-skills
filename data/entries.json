@@ -2697,5 +2697,28 @@
       "market-data",
       "open-data"
     ]
+  },
+  {
+    "slug": "overchat",
+    "name": "Overchat",
+    "kind": "mcp_server",
+    "category": "media",
+    "tagline": "Generate and edit images and videos with 60 AI models over a hosted Streamable HTTP MCP server.",
+    "description": "Hosted remote MCP server for generating and editing images and videos with 60 AI models, including GPT Image 2.6, Nano Banana 3, Seedance 2.6 and Kling 4.0. Streamable HTTP with OAuth 2.1 sign-in, or an API key. Works on every plan, including Free; images and videos use Overchat credits.",
+    "repo_url": null,
+    "website_url": "https://overchat.ai/mcp",
+    "mcp_endpoint": "https://api.overchat.ai/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http overchat https://api.overchat.ai/mcp",
+    "auth_type": "oauth",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "image-generation",
+      "video-generation",
+      "image-editing",
+      "oauth"
+    ]
   }
 ]
