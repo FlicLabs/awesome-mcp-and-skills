@@ -2697,5 +2697,28 @@
       "market-data",
       "open-data"
     ]
+  },
+  {
+    "slug": "eventtia-mcp",
+    "name": "Eventtia MCP",
+    "kind": "mcp_server",
+    "category": "productivity",
+    "tagline": "Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.",
+    "description": "Official hosted remote MCP server (Streamable HTTP, OAuth 2.1 with dynamic client registration, scope api_access) with 51 tools to manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform. Requires an Eventtia account.",
+    "repo_url": "https://github.com/Eventtia/connect-mcp-server",
+    "website_url": "https://www.eventtia.com/mcp-server/",
+    "mcp_endpoint": "https://connect-mcp.eventtia.com/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp",
+    "auth_type": "oauth",
+    "license": "MIT",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "events",
+      "event-management",
+      "registration",
+      "oauth"
+    ]
   }
 ]

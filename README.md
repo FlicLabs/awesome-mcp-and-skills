@@ -195,6 +195,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **HTTP x402 Protocol** | Payments Protocol | `npm install @x402/fetch` | [x402-foundation/x402](https://github.com/x402-foundation/x402) |
 
 | **Scavenger Security Labs (8 Audit Endpoints)** | Security & Audits | `https://api.leanupjs.org/.well-known/x402` | [api.leanupjs.org/docs](https://api.leanupjs.org/docs) |
+| **Eventtia MCP** | Productivity | `oauth` | `https://connect-mcp.eventtia.com/mcp` | [Eventtia/connect-mcp-server](https://github.com/Eventtia/connect-mcp-server) |
 
 ---
 
