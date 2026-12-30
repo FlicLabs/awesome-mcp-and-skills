@@ -184,6 +184,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **OpenAI Codex Skills Catalog** | Agent Skills | `npx skills add openai/skills` | [openai/skills](https://github.com/openai/skills) |
 | **USPS Physical Mail Skill** | Communication & Physical Mail | `npx skills add FlicLabs/usps-mail-mcp` | [FlicLabs/usps-mail-mcp](https://github.com/FlicLabs/usps-mail-mcp) |
 | **GiftAnalyzer Gift Finder Skill** | Payments & Commerce | `npx skills add theguysaccount/giftanalyzer-mcp` | [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) |
+| **Visual Diff Gate Lite** | Testing & QA | `npx skills add hangry-software/visual-diff-gate-lite --skill visual-diff-gate-lite` | [hangry-software/visual-diff-gate-lite](https://github.com/hangry-software/visual-diff-gate-lite) |
 
 | **[Lead Scorer Outreach](https://lead-scorer.com/plugin)** | B2B Marketing & Sales | `/plugin marketplace add nymphar-ai/lead-scorer-plugin` then `/plugin install lead-scorer-outreach@lead-scorer` | [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) |
 | **Seedream Image** | Agent Skills | `npx skills add acedatacloud/skills --skill seedream-image` | [AceDataCloud/Skills](https://github.com/AceDataCloud/Skills/tree/main/skills/seedream-image) |

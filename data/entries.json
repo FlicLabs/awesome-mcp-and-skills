@@ -2697,5 +2697,26 @@
       "market-data",
       "open-data"
     ]
+  },
+  {
+    "slug": "visual-diff-gate-lite",
+    "name": "Visual Diff Gate Lite",
+    "kind": "agent_skill",
+    "category": "agent-skills",
+    "tagline": "Verify visual claims against real captures: MATCH, DEFECT, or UNVERIFIED",
+    "description": "Free MIT-licensed Agent Skill from Hangry Software LLC that verifies an agent's visual claims — screens, pages, renders, charts, edited images — against real captures, side by side under matched conditions, across eight defect classes (missing element, extra element, geometry, color and value, text and labels, alignment and spacing, state, artifacts), returning MATCH, DEFECT (class and location named), or UNVERIFIED. Documented primary target is Meta Muse, with folder install for any SKILL.md-format harness.",
+    "repo_url": "https://github.com/hangry-software/visual-diff-gate-lite",
+    "website_url": "https://hangrysoftware.com/skill-library",
+    "mcp_endpoint": null,
+    "x402_endpoint": null,
+    "install_cmd": "npx skills add hangry-software/visual-diff-gate-lite --skill visual-diff-gate-lite",
+    "auth_type": "none",
+    "license": "MIT",
+    "tags": [
+      "agent-skills",
+      "visual-verification",
+      "qa",
+      "testing"
+    ]
   }
 ]
