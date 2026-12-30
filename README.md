@@ -196,6 +196,8 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 
 | **Scavenger Security Labs (8 Audit Endpoints)** | Security & Audits | `https://api.leanupjs.org/.well-known/x402` | [api.leanupjs.org/docs](https://api.leanupjs.org/docs) |
 
+| **TALA by Lille** | Media & Animation | `https://fluid-quote.kanugideontownsville.workers.dev/tala/storyboard` | [Townsvilledh/tala-by-lille](https://github.com/Townsvilledh/tala-by-lille) |
+
 ---
 
 ## License
