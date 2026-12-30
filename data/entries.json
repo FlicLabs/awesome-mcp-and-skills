@@ -2697,5 +2697,31 @@
       "market-data",
       "open-data"
     ]
+  },
+  {
+    "slug": "bnm-data-shop",
+    "name": "BNM Data Shop",
+    "kind": "mcp_server",
+    "category": "data-search",
+    "tagline": "Official USDA farm market prices and other agency records, paid per request over x402.",
+    "description": "Hosted remote MCP server (Streamable HTTP, no API key) for official public data. GET /ticks returns the current USDA AMS farm market price table (cattle, hay, grain and other AMS reports, including feeder cattle auction reports) for $0.05 in USDC on Base. Other doors sell official agency letters, orders and decisions at $0.02 per document or $0.05 per page of 10. Free tools: search and firm-check; free /sample and per-door index search.",
+    "repo_url": null,
+    "website_url": "https://ticks.bnm.farm",
+    "mcp_endpoint": "https://ticks.bnm.farm/mcp",
+    "x402_endpoint": "https://ticks.bnm.farm/ticks",
+    "install_cmd": "claude mcp add --transport http bnm-data-shop https://ticks.bnm.farm/mcp",
+    "auth_type": "x402",
+    "license": null,
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "x402",
+      "base-usdc",
+      "usda",
+      "agriculture",
+      "farm-prices",
+      "official-data",
+      "open-data"
+    ]
   }
 ]
