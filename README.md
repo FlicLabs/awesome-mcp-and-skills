@@ -95,6 +95,7 @@ All entries below are real, verified open-source projects mirrored in [`data/ent
 | **Protext — OpenID Connect Portable AI Memory & Context Vault MCP** | Cloud & Infrastructure | `none` | `https://protext.org/api/mcp` | [FlicLabs/protext](https://github.com/FlicLabs/protext) |
 | **Droid Open Robotics & Automation MCP** | Agent Workflows | `none` | `https://droid.org/api/mcp` | [droid.org](https://droid.org) |
 | **FlicHire Video Editor Recruiting MCP** | Agent Workflows | `none` | `https://www.flichire.com/api/mcp` | [www.flichire.com](https://www.flichire.com) |
+| **ImuTechz Skill Store** | Data & Search | `oauth` | `https://mcp.imutechz.in/mcp` | [imutechz.in/mcp](https://imutechz.in/mcp) |
 | **Corpvance AI Engineering Studio MCP** | Developer Tools | `none` | `https://www.corpvance.com/api/mcp` | [www.corpvance.com](https://www.corpvance.com) |
 | **Deepvid AI Cinema & Keyframe MCP** | Frontend & Web | `none` | `https://deepvid.ai/api/mcp` | [deepvid.ai](https://deepvid.ai) |
 | **BloxBuilder Roblox Studio Luau MCP** | Developer Tools | `none` | `https://www.bloxbuilder.org/api/mcp` | [www.bloxbuilder.org](https://www.bloxbuilder.org) |
