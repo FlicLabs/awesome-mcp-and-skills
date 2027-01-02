@@ -2697,5 +2697,26 @@
       "market-data",
       "open-data"
     ]
+  },
+  {
+    "slug": "imutechz-skill-store",
+    "name": "ImuTechz Skill Store",
+    "kind": "mcp_server",
+    "category": "data-search",
+    "tagline": "Search, check and load agent skills (SKILL.md) for Claude Code, Cursor, Codex and OpenCode.",
+    "description": "Remote MCP server (Streamable HTTP) over the ImuTechz Agent Skills Store. Nine read-only tools find a skill for a task, show its source, licence and risky patterns, and load its SKILL.md. Free; sign in once with OAuth.",
+    "repo_url": null,
+    "website_url": "https://imutechz.in/mcp",
+    "mcp_endpoint": "https://mcp.imutechz.in/mcp",
+    "x402_endpoint": null,
+    "install_cmd": "claude mcp add --transport http imutechz https://mcp.imutechz.in/mcp",
+    "auth_type": "oauth",
+    "license": "Proprietary",
+    "tags": [
+      "mcp",
+      "streamable-http",
+      "agent-skills",
+      "skill-md"
+    ]
   }
 ]
